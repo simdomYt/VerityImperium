@@ -140,6 +140,24 @@ html{scroll-behavior:auto}
 html,body,button,input,select,.king,#wheel,.wheelbox,section{touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
 button,.king,.hub,.ptr,#wheel{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 html,body{overscroll-behavior:none}
+
+#admbtn{z-index:130!important}#adm{z-index:140}
+:root[data-t="1"]{--bg:#1a0509;--bg2:#4a0f1c;--gold:#ff8a5c;--gold2:#ffe0c8;--gold3:#9a2f1c}
+:root[data-t="2"]{--bg:#04130d;--bg2:#0f4a32;--gold:#6ff0b0;--gold2:#e0fff0;--gold3:#1c8a5a}
+:root[data-t="3"]{--bg:#04101c;--bg2:#0f3a6a;--gold:#5cc8ff;--gold2:#e0f4ff;--gold3:#1c5a9a}
+:root[data-t="4"]{--bg:#1a0714;--bg2:#5a1450;--gold:#ff8ad8;--gold2:#ffe0f4;--gold3:#9a1c7a}
+:root[data-t="5"]{--bg:#0a0e14;--bg2:#2a3445;--gold:#c8d4e6;--gold2:#fff;--gold3:#6a7a90}
+:root[data-t="6"]{--bg:#000;--bg2:#1a1408;--gold:#f0c35a;--gold2:#fff3c4;--gold3:#9a6b1c}
+:root[data-t]:not([data-t=""]) body{background:radial-gradient(ellipse at top,var(--bg2),var(--bg) 70%) fixed!important}
+:root[data-t]:not([data-t=""]) section{background:linear-gradient(160deg,var(--bg2),var(--bg)) padding-box,linear-gradient(135deg,var(--gold3),var(--gold2),var(--gold)) border-box!important}
+[data-btn=r] button{border-radius:999px}
+[data-btn=g] button:not(#admbtn){background:linear-gradient(var(--gold2),var(--gold));color:#2a1b10}
+[data-btn=s] button{background:#ffffff1c;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-color:#ffffff55}
+#clubbtn{position:fixed;left:10px;bottom:10px;z-index:90}
+.glass{background:#ffffff14!important;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);border:1px solid #ffffff40!important;border-radius:22px;box-shadow:0 8px 32px #0006}
+.kgrid{display:grid;gap:6px;margin:12px auto;max-width:340px}.kttt{grid-template-columns:repeat(3,1fr)}.kc4{grid-template-columns:repeat(7,1fr)}.kmem{grid-template-columns:repeat(4,1fr)}
+.kc{aspect-ratio:1;display:grid;place-items:center;font-size:1.7rem;border-radius:14px;background:#ffffff1c;border:1px solid #ffffff44;color:#fff;cursor:pointer;user-select:none;-webkit-user-select:none}
+.kc4 .kc{border-radius:50%;font-size:1rem}.rxb{aspect-ratio:auto;height:180px;width:100%}
 </style>
 </head>
 <body>
@@ -157,8 +175,21 @@ html,body{overscroll-behavior:none}
   <div class="row"><button data-a="rain">🌧 Дощ веріті (кількість вище)</button><button data-a="gold">✨ Золота година +15%</button><button data-a="party">🎉 Свято</button></div>
   <label for="atxt">Оголошення на весь сайт</label><input id="atxt" maxlength="120">
   <div class="row"><button data-a="ann">Оголосити</button><button data-a="annx">Прибрати</button></div>
+  <div class="sub">Дизайн і сайт</div>
+  <div class="row"><select id="ath"></select><button data-a="theme">Поставити тему</button><button data-a="treset">♻ Скинути дизайн</button></div>
+  <div class="row"><button data-a="mt1">🛠 Технічний режим</button><button data-a="mt0">Зняти режим</button><button data-a="clean">🧹 Очистити зайве</button><button data-a="bld">🧱 Конструктор 🔒</button></div>
+  <div id="bld" hidden><div id="blist"></div><label for="bbt">Стиль кнопок</label><select id="bbt"><option value="">Стандартні</option><option value="r">Круглі</option><option value="g">Золоті</option><option value="s">Скляні</option></select><div class="row"><button data-a="bsave">Зберегти конструктор</button></div></div>
+  <div class="info">Ключ клубу на сьогодні: <b id="akey">…</b></div>
   <div id="aout"></div><div class="row" style="justify-content:center"><button class="aclose">Закрити</button></div>
  </div></div></div>
+<div id="mt" class="modal" hidden style="z-index:110"><div class="mbox"><div style="font-size:4rem">🛠</div><h2 class="gold" style="justify-content:center">Технічні роботи</h2><p>Імперія оновлюється. Повернись трохи згодом.</p></div></div>
+<button id="clubbtn">🔮 Клуб</button>
+<div id="club" class="modal" hidden style="background:radial-gradient(circle at 20% 20%,#ff5ca8aa,transparent 45%),radial-gradient(circle at 80% 30%,#4ca8ffaa,transparent 45%),radial-gradient(circle at 50% 90%,#7cff9faa,transparent 45%),#0b0b1a"><div class="mbox glass">
+<h2 class="gold" style="justify-content:center">🔮 Клуб</h2>
+<div id="kgate"><p>Введи ключ доступу</p><input id="kkey" autocomplete="off"><div class="row" style="justify-content:center"><button id="kgo">Увійти</button><button class="kx">Закрити</button></div><div id="kerr"></div></div>
+<div id="khub" hidden><div class="row" style="justify-content:center"><button data-g="ttt">❌ Хрестики-нулики</button><button data-g="c4">🔴 4 в ряд</button><button data-g="mem">🧠 Пам'ять</button><button data-g="rx">⚡ Реакція</button></div><div class="row" style="justify-content:center"><button class="kx">Закрити</button></div></div>
+<div id="kgame" hidden><div id="kst"></div><div id="kbd"></div><div class="row" style="justify-content:center"><button id="kback">← Назад</button></div></div>
+</div></div>
 <button id="admbtn">👑 Адмін</button>
 <div id="prog"></div>
 <canvas id="dust"></canvas><div id="flash"></div>
@@ -172,7 +203,7 @@ html,body{overscroll-behavior:none}
 </header>
 <main>
 <div id="ann"></div>
-<section id="wallet">
+<section id="wallet" data-b="wallet">
   <div class="bar">
     <div><div class="cin" id="who">Підданий</div><div class="title" id="rank">…</div></div>
     <div class="bal"><span id="bal">0</span> <small>веріті</small></div>
@@ -180,7 +211,7 @@ html,body{overscroll-behavior:none}
   <div class="info" id="status">Підключаємось до скарбниці…</div>
 </section>
 
-<section>
+<section data-b="wheel">
   <h2>Колесо фортуни</h2>
   <div class="game">
     <div class="wheelbox">
@@ -206,7 +237,7 @@ html,body{overscroll-behavior:none}
   </div>
 </section>
 
-<section>
+<section data-b="halls">
   <h2>Ігрові зали</h2>
   <label for="bet2">Ставка для всіх ігор нижче, веріті</label><input id="bet2" type="number" min="10" step="10" value="50" inputmode="numeric">
   <div class="sub">Автомат «Три корони»</div>
@@ -221,20 +252,20 @@ html,body{overscroll-behavior:none}
   <div class="row"><button class="g2" data-g="dice">Кинути кубики</button></div>
   <div id="msg2" style="min-height:2.5em;text-align:center;margin-top:12px;font-size:1.2rem"></div>
 </section>
-<section>
+<section data-b="decree">
   <h2>Королівський указ</h2>
   <p style="text-align:center">Раз на добу імператор видає указ — і щедро винагороджує слухняних.</p>
   <div class="row" style="justify-content:center"><button id="decree">📜 Отримати указ дня</button></div>
   <div id="decmsg" style="text-align:center;margin-top:12px;min-height:2em"></div>
 </section>
-<section>
+<section data-b="lb">
   <h2>Найзаможніші піддані</h2>
   <ol id="lb"><li>Завантаження…</li></ol>
   <div style="margin-top:12px"><label for="nick">Твоє ім'я в імперії</label>
   <div class="promo"><input id="nick" maxlength="16" placeholder="Артьом сюди не входить"><button id="savenick">Зберегти</button></div></div>
 </section>
 
-<section>
+<section data-b="rules">
   <h2>Правила імперії</h2>
   <ol class="rules">
     <li>I. Без Артьома вхід Артьому заборонений.</li>
@@ -247,7 +278,7 @@ html,body{overscroll-behavior:none}
   <p class="cin" style="text-align:center;margin-top:16px">Слава Імперії Веріті!</p>
 </section>
 
-<section>
+<section data-b="pics">
   <div class="imgs">
     <img src="empire.jpeg" alt="Плакат Імперії Веріті з королем-смайликом">
     <img src="rules.jpeg" alt="Правила Імперії">
@@ -432,7 +463,7 @@ function flash(t){const f=$("flash");f.textContent=t;f.classList.remove("on");vo
 /* ---------- синхронізація та конфіг ---------- */
 function startSync(){
   uref.on("value",s=>{const v=s.val();if(v&&ME&&!spinning&&!busy2){ME.data=v;render()}});
-  fdb.ref("config").on("value",s=>{const c=s.val()||{};GOLD=c.golden||0;
+  fdb.ref("config").on("value",s=>{const c=s.val()||{};GOLD=c.golden||0;applyCfg(c);
     const a=$("ann");a.textContent=c.announce?"📢 "+c.announce:"";a.style.display=c.announce?"block":"none";
     if(PARTY0&&c.party>PARTY0){fx("👑",20);fx("😀",20);flash("СВЯТО В ІМПЕРІЇ!")}
     PARTY0=c.party||PARTY0||1;if(ME)render()});
@@ -497,7 +528,7 @@ document.querySelectorAll(".aclose").forEach(b=>b.onclick=closeAdm);
 $("admbtn").onclick=()=>{$("adm").hidden=false;$("apw").value="";$("apwerr").textContent=""};
 $("apwgo").onclick=async()=>{
   if(await sha($("apw").value)!==AH){$("apwerr").textContent="Невірний пароль. Варту повідомлено.";return}
-  $("alogin").hidden=true;$("apanel").hidden=false;aLoad();
+  $("alogin").hidden=true;$("apanel").hidden=false;aLoad();sessionStorage.setItem("adm","1");chkMt();cleanup();showKey();
 };
 async function aLoad(){
   let all={};
@@ -531,7 +562,7 @@ $("apanel").onclick=async e=>{
     if(a==="rain"){const up={};Object.entries(AU).forEach(([k,u])=>up[k+"/balance"]=(u.balance||0)+amt);await fdb.ref("users").update(up);await aLoad()}
     if(a==="gold")await fdb.ref("config/golden").set(Date.now()+HOUR);
     if(a==="party")await fdb.ref("config/party").set(Date.now());
-    if(a==="ann")await fdb.ref("config/announce").set($("atxt").value.trim());
+    if(a==="ann")await fdb.ref("config").update({announce:$("atxt").value.trim(),annAt:Date.now()});
     if(a==="annx")await fdb.ref("config/announce").set("");
     out.textContent="Готово ✔";
   }catch(err){out.textContent="Помилка: "+err.message;out.style.color="#ff9a9a"}
@@ -543,6 +574,162 @@ function gate(){
   if(sessionStorage.getItem("veriti_ok")){$("bot").remove();init();return}
   $("botbtn").onclick=e=>{if(!e.isTrusted)return;sessionStorage.setItem("veriti_ok","1");$("bot").remove();init()};
 }
+
+/* ---------- теми, конструктор, техрежим, очистка ---------- */
+const BH="2c794f91063231829769e44a3f14f7a81761ce84a6ea5b28bd63109cf395e972",PH="94026ed3f20a217455d5b63d7a7fea452955e5f9ebbef9c803006317212947a7";
+const THEMES=["Класична","Багряна","Смарагд","Океан","Рожевий захід","Льодова","Чорне золото"];
+const BLK={wallet:"Гаманець",wheel:"Колесо",halls:"Ігрові зали",decree:"Указ",lb:"Рейтинг",rules:"Правила",pics:"Плакати"};
+let MT=false,CF={},BL={o:Object.keys(BLK),h:[]},KH=null,G=null,Q=null,RT=0;
+THEMES.forEach((n,i)=>$("ath").add(new Option(n,i?i:"")));
+const isEmp=()=>sessionStorage.getItem("adm")==="1"||!!(ME&&ME.data&&ME.data.god);
+function chkMt(){$("mt").hidden=!(MT&&!isEmp())}
+function applyCfg(c){
+  CF=c;const d=document.documentElement,L=c.lay;
+  d.dataset.t=c.theme||"";d.dataset.btn=(L&&L.b)||"";
+  if(L){const m=document.querySelector("main"),end=$("devinfo");
+    (L.o||[]).forEach(k=>{const e=document.querySelector('[data-b="'+k+'"]');if(e)m.insertBefore(e,end)});
+    document.querySelectorAll("[data-b]").forEach(e=>e.style.display=(L.h||[]).includes(e.dataset.b)?"none":"")}
+  else document.querySelectorAll("[data-b]").forEach(e=>e.style.display="");
+  MT=!!c.maint;chkMt();
+  if(isEmp()&&online&&!window._cl){window._cl=1;cleanup()}
+}
+async function cleanup(){
+  if(!online)return 0;const n=Date.now(),c=(await fdb.ref("config").once("value")).val()||{},up={},mu={};
+  if(c.golden&&c.golden<n)up.golden=null;
+  if(c.party&&n-c.party>36e5)up.party=null;
+  if(c.announce&&n-(c.annAt||0)>864e5){up.announce=null;up.annAt=null}
+  if(Object.keys(up).length)await fdb.ref("config").update(up);
+  const q=(await fdb.ref("mp").once("value")).val()||{};
+  Object.entries(q.r||{}).forEach(([k,r])=>{if(n-(r.ts||0)>36e5)mu["r/"+k]=null});
+  Object.entries(q.m||{}).forEach(([k,r])=>{if(n-(r.ts||0)>6e5)mu["m/"+k]=null});
+  Object.entries(q.q||{}).forEach(([g,e])=>{if(e&&n-e.ts>12e4)mu["q/"+g]=null});
+  if(Object.keys(mu).length)await fdb.ref("mp").update(mu);
+  return Object.keys(up).length+Object.keys(mu).length;
+}
+function bRender(){$("blist").innerHTML=BL.o.map(k=>'<div class="row"><b style="min-width:110px">'+BLK[k]+'</b><button data-m="u" data-k="'+k+'">▲</button><button data-m="d" data-k="'+k+'">▼</button><button data-m="e" data-k="'+k+'">'+(BL.h.includes(k)?"🚫":"👁")+'</button></div>').join("")}
+$("blist").onclick=e=>{const k=e.target.dataset.k,m=e.target.dataset.m;if(!k)return;const o=BL.o,i=o.indexOf(k);
+  if(m==="u"&&i>0){[o[i-1],o[i]]=[o[i],o[i-1]]}
+  if(m==="d"&&i<o.length-1){[o[i+1],o[i]]=[o[i],o[i+1]]}
+  if(m==="e")BL.h=BL.h.includes(k)?BL.h.filter(x=>x!==k):[...BL.h,k];
+  bRender()};
+$("apanel").addEventListener("click",async e=>{
+  const a=e.target.dataset.a;if(!["theme","treset","mt1","mt0","clean","bld","bsave"].includes(a))return;
+  e.stopImmediatePropagation();const o=$("aout");o.style.color="";
+  try{
+    if(!online){o.textContent="Потрібен Firebase (онлайн).";return}
+    const c=fdb.ref("config");
+    if(a==="theme"){const v=$("ath").value;v?await c.child("theme").set(v):await c.child("theme").remove()}
+    if(a==="treset")await c.update({theme:null,lay:null});
+    if(a==="mt1")await c.child("maint").set(1);
+    if(a==="mt0")await c.child("maint").remove();
+    if(a==="clean"){const n=await cleanup();o.textContent="Очищено записів: "+n;return}
+    if(a==="bld"){const p=prompt("Пароль конструктора");if(p===null)return;
+      if(await sha(p)!==BH){o.textContent="Невірний пароль";o.style.color="#ff9a9a";return}
+      const L=CF.lay||{},ol=L.o||[];BL={o:[...ol,...Object.keys(BLK).filter(k=>!ol.includes(k))],h:L.h?[...L.h]:[]};
+      $("bbt").value=L.b||"";bRender();$("bld").hidden=false;o.textContent="";return}
+    if(a==="bsave")await c.child("lay").set({o:BL.o,h:BL.h,b:$("bbt").value});
+    o.textContent="Готово ✔";
+  }catch(err){o.textContent="Помилка: "+err.message;o.style.color="#ff9a9a"}
+},true);
+
+/* ---------- клуб ---------- */
+const today=()=>new Date().toISOString().slice(0,10);
+async function dkey(){const h=await sha("vc|"+today());return String(parseInt(h.slice(0,8),16)%1e6).padStart(6,"0")}
+async function showKey(){$("akey").textContent=await dkey()}
+const clubOK=()=>isEmp()||(ME&&ME.data.club)||localStorage.getItem("vclub")===today();
+function kShow(w){["kgate","khub","kgame"].forEach(i=>$(i).hidden=i!==w)}
+const kst=t=>$("kst").textContent=t;
+$("clubbtn").onclick=()=>{$("club").hidden=false;kShow(clubOK()?"khub":"kgate");$("kerr").textContent=""};
+document.querySelectorAll(".kx").forEach(b=>b.onclick=()=>{kLeave();$("club").hidden=true});
+$("kgo").onclick=async()=>{const v=$("kkey").value.trim();$("kkey").value="";
+  if(v&&await sha(v)===PH){const nu=await store.update(c=>{c.club=1;return c});if(nu)ME.data=nu;kShow("khub");return}
+  if(v&&v===await dkey()){localStorage.setItem("vclub",today());kShow("khub");return}
+  $("kerr").textContent="Невірний ключ"};
+$("khub").onclick=e=>{const g=e.target.dataset.g;if(g)startG(g)};
+$("kback").onclick=()=>{kLeave();kShow("khub")};
+$("kbd").onclick=e=>KH&&KH(e);
+function kLeave(){
+  if(Q){Q.stop=true;try{Q.mr&&Q.mr.off("value",Q.cb);Q.qr&&Q.qr.transaction(c=>c&&c.id===ME.id?null:c)}catch(e){}Q=null}
+  if(G){if(G.rr){G.rr.off("value",G.cb);if(!G.w)G.rr.update({w:"L"+G.me})}G=null}
+  clearTimeout(RT);KH=null;$("kbd").innerHTML=""}
+const LN=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+const GM={
+ ttt:{b:"---------",
+  mv(b,m,ch){return b[m]==="-"?b.slice(0,m)+ch+b.slice(m+1):null},
+  legal(b){return[...b].map((c,i)=>c==="-"?i:-1).filter(i=>i>=0)},
+  win(b){for(const[a,c,d]of LN)if(b[a]!=="-"&&b[a]===b[c]&&b[a]===b[d])return b[a];return b.includes("-")?null:"D"}},
+ c4:{b:"-".repeat(42),
+  mv(b,col,ch){for(let r=5;r>=0;r--)if(b[r*7+col]==="-"){const i=r*7+col;return b.slice(0,i)+ch+b.slice(i+1)}return null},
+  legal(b){return[0,1,2,3,4,5,6].filter(c=>b[c]==="-")},
+  win(b){for(let r=0;r<6;r++)for(let c=0;c<7;c++){const ch=b[r*7+c];if(ch==="-")continue;
+    for(const[dr,dc]of[[0,1],[1,0],[1,1],[1,-1]]){let k=1;while(k<4){const R=r+dr*k,C=c+dc*k;if(R<0||R>5||C<0||C>6||b[R*7+C]!==ch)break;k++}if(k===4)return ch}}
+    return b.includes("-")?null:"D"}}};
+/* суперник: інколи пропускає виграш/блок і робить випадкові ходи, як людина */
+function botMove(g,b,ch){
+  const M=GM[g],op=ch==="X"?"O":"X",L=M.legal(b);
+  const find=c=>L.find(m=>{const n=M.mv(b,m,c);return n&&M.win(n)===c});
+  if(Math.random()<.12)return pick(L);
+  const w=find(ch);if(w!==undefined&&Math.random()>.15)return w;
+  const bl=find(op);if(bl!==undefined&&Math.random()>.3)return bl;
+  if(g==="ttt"){const pr=[4,0,2,6,8,1,3,5,7].filter(m=>L.includes(m));return Math.random()<.6?pr[0]:pick(L)}
+  const safe=L.filter(m=>{const n=M.mv(b,m,ch);return!M.legal(n).some(x=>{const o=M.mv(n,x,op);return o&&M.win(o)===op})});
+  const pool=(safe.length&&Math.random()<.65)?safe:L;
+  return [...pool].sort((a,c)=>Math.abs(a-3)-Math.abs(c-3)+(Math.random()-.5)*3)[0]}
+function startG(g){
+  kLeave();if(g==="mem")return memG();if(g==="rx")return rxG();
+  kShow("kgame");G={g,b:GM[g].b,t:0,me:0,bot:false,rr:null,w:null};
+  KH=e=>{const i=e.target.dataset.i;if(i!=null)move(g==="ttt"?+i:+i%7)};
+  drawG();if(!online)botStart();else find()}
+async function find(){
+  const g=G.g,t0=Date.now(),qr=fdb.ref("mp/q/"+g);let took=null;const qq=Q={stop:false};
+  kst("Шукаю суперника…");
+  try{await qr.transaction(c=>{took=null;if(c&&c.id!==ME.id&&Date.now()-c.ts<70000){took=c;return null}return{id:ME.id,ts:Date.now()}})}catch(e){botStart();return}
+  if(qq.stop)return;
+  if(took){const rid=took.id+"_"+ME.id+"_"+Date.now();
+    await fdb.ref("mp/r/"+rid).set({b:GM[g].b,t:0,w:"",p:[took.id,ME.id],ts:Date.now()});
+    await fdb.ref("mp/m/"+took.id).set({r:rid,ts:Date.now()});return joinRoom(rid,1)}
+  const mr=fdb.ref("mp/m/"+ME.id);
+  const cb=mr.on("value",s=>{const v=s.val();if(v&&!qq.stop){qq.stop=true;mr.off("value",cb);mr.remove();joinRoom(v.r,0)}});
+  qq.cb=cb;qq.mr=mr;qq.qr=qr;
+  while(!qq.stop&&Date.now()-t0<60000)await sleep(500);
+  for(let s=10;s>0&&!qq.stop;s--){kst("Нікого не знайдено. Старт через "+s+" с… (← Назад, щоб скасувати)");await sleep(1000)}
+  if(qq.stop)return;
+  qq.stop=true;mr.off("value",cb);qr.transaction(c=>c&&c.id===ME.id?null:c);Q=null;botStart()}
+function joinRoom(rid,me){Q=null;const rr=fdb.ref("mp/r/"+rid);G.me=me;G.rr=rr;G.bot=false;
+  G.cb=rr.on("value",s=>{const v=s.val();if(!v||!G)return;G.b=v.b;G.t=v.t;G.w=v.w||null;drawG()})}
+function botStart(){G.bot=true;G.me=Math.random()<.5?0:1;G.t=0;G.b=GM[G.g].b;G.w=null;drawG();if(G.t!==G.me)botTurn()}
+function endTurn(){const w=GM[G.g].win(G.b);if(w)G.w=w;else G.t=1-G.t;drawG();if(!G.w&&G.bot&&G.t!==G.me)botTurn()}
+async function botTurn(){const g=G;await sleep(700+Math.random()*1600);if(G!==g||g.w)return;
+  const ch="XO"[g.t],m=botMove(g.g,g.b,ch);g.b=GM[g.g].mv(g.b,m,ch);endTurn()}
+function move(m){
+  if(!G||G.w||G.t!==G.me||(!G.bot&&!G.rr))return;const M=GM[G.g],ch="XO"[G.me],n=M.mv(G.b,m,ch);if(!n)return;
+  if(G.bot){G.b=n;endTurn();return}
+  G.rr.transaction(s=>{if(!s||s.w||s.t!==G.me)return;const nb=M.mv(s.b,m,ch);if(!nb)return;return{...s,b:nb,t:1-s.t,w:M.win(nb)||""}})}
+function drawG(){
+  if(!G||(!G.bot&&!G.rr))return;const g=G.g,my="XO"[G.me],w=G.w;
+  if(w)kst(w==="D"?"Нічия":w[0]==="L"?(+w[1]===G.me?"Ти вийшов":"Суперник вийшов — перемога!"):(w===my?"🏆 Перемога!":"Поразка"));
+  else kst(G.t===G.me?"Твій хід ("+(g==="ttt"?my:my==="X"?"🔴":"🟡")+")":"Хід суперника…");
+  $("kbd").innerHTML='<div class="kgrid k'+g+'">'+[...G.b].map((c,i)=>'<div class="kc" data-i="'+i+'">'+(c==="-"?"":g==="ttt"?c:c==="X"?"🔴":"🟡")+'</div>').join("")+'</div>'}
+function memG(){
+  kShow("kgame");const E=["🍋","🍒","💎","👑","😀","🔮"],d=[...E,...E].sort(()=>Math.random()-.5);let o=[],m=0,f=0,lock=false;const t0=Date.now();
+  kst("Знайди всі пари");
+  $("kbd").innerHTML='<div class="kgrid kmem">'+d.map((e,i)=>'<div class="kc" data-c="'+i+'"></div>').join("")+'</div>';
+  KH=async ev=>{const el=ev.target,i=el.dataset.c;if(i==null||lock||el.textContent)return;
+    el.textContent=d[i];o.push(el);
+    if(o.length===2){m++;lock=true;
+      if(o[0].textContent===o[1].textContent){f++}else{await sleep(800);o.forEach(x=>x.textContent="")}
+      o=[];lock=false;kst("Ходів: "+m);
+      if(f===6){const s=Math.round((Date.now()-t0)/1000),b=+localStorage.getItem("vmem")||999;if(s<b)localStorage.setItem("vmem",s);kst("Готово! "+m+" ходів, "+s+" с (рекорд "+Math.min(s,b)+" с)")}}}}
+function rxG(){
+  kShow("kgame");let r=0,sum=0,rdy=false,t0=0,on=true;const bd=$("kbd");
+  const next=()=>{rdy=false;bd.innerHTML='<div class="kc rxb" style="background:#ff4d6d66">Чекай…</div>';
+    RT=setTimeout(()=>{rdy=true;t0=performance.now();bd.firstChild.style.background="#4dff88aa";bd.firstChild.textContent="ЗАРАЗ!"},1200+Math.random()*2800)};
+  kst("3 раунди. Тисни, коли стане зеленим");next();
+  KH=()=>{if(!on)return;
+    if(!rdy){clearTimeout(RT);kst("Зарано! Ще раз");next();return}
+    const ms=Math.round(performance.now()-t0);sum+=ms;r++;
+    if(r<3){kst("Раунд "+r+": "+ms+" мс");next()}
+    else{on=false;const a=Math.round(sum/3),b=+localStorage.getItem("vrx")||9999;if(a<b)localStorage.setItem("vrx",a);kst("Середнє: "+a+" мс (рекорд "+Math.min(a,b)+")");bd.innerHTML=""}}}
 
 /* ---------- прогрес прокручування ---------- */
 addEventListener("scroll",()=>{const h=document.documentElement;$("prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+"%"},{passive:true});
