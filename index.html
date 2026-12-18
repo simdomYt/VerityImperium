@@ -82,18 +82,78 @@ ol{padding:0;list-style:none;margin:0}
 #flash.on{animation:fl 1.8s ease-out}
 @keyframes fl{0%{opacity:0;transform:scale(.4)}15%{opacity:1;transform:scale(1.1)}70%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}#wheel{transition-duration:.01s}.fx{display:none}}
+
+#ann{display:none;margin:18px 0 0;padding:12px 16px;text-align:center;border:2px solid var(--gold);border-radius:8px;background:linear-gradient(90deg,#4b1e8a,#7a2fb8,#4b1e8a);color:var(--gold2);font-size:1.15rem;box-shadow:0 0 30px #7a2fb888}
+.modal{position:fixed;inset:0;z-index:100;background:#000d;display:grid;place-items:center;padding:14px;overflow:auto;backdrop-filter:blur(6px)}
+.mbox{max-width:560px;width:100%;margin:auto;text-align:center;padding:26px;border:2px solid var(--gold);border-radius:12px;background:linear-gradient(160deg,#2f1760,#120a21);box-shadow:0 0 60px #f0c35a55}
+#admbtn{position:fixed;left:10px;bottom:10px;z-index:40;opacity:.55;padding:6px 10px;font-size:.85rem}#admbtn:hover{opacity:1}
+.sub{font-size:1.1rem;color:var(--gold);margin:22px 0 8px;font-family:'Cinzel Decorative'}
+.reels{display:flex;gap:10px;justify-content:center;margin:8px 0}
+.reels span{width:84px;height:92px;display:grid;place-items:center;font-size:3.2rem;background:#f3e6c8;border:3px solid var(--gold);border-radius:10px;box-shadow:inset 0 6px 14px #0007,0 0 18px #f0c35a55}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center}
+.mbox select{width:100%;padding:10px;font:inherit;background:#f3e6c8;color:var(--ink);border:2px solid var(--gold);border-radius:6px}
+#apanel{text-align:left}#apanel .row{margin:8px 0;justify-content:flex-start}#aout{min-height:1.5em;color:var(--ok)}
+
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+body::before{content:"";position:fixed;inset:-25%;z-index:0;pointer-events:none;background:radial-gradient(38% 38% at 18% 28%,#7a2fb877,transparent),radial-gradient(34% 34% at 82% 18%,#f0c35a30,transparent),radial-gradient(40% 40% at 62% 82%,#b3262e44,transparent),radial-gradient(30% 30% at 12% 85%,#2f6fd855,transparent);animation:aur 22s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate(6%,4%) rotate(14deg) scale(1.15)}}
+body::after{content:"";position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.9;background:radial-gradient(ellipse at center,transparent 55%,#000b 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='.07'/%3E%3C/svg%3E")}
+#prog{position:fixed;top:0;left:0;height:4px;width:0;z-index:95;background:linear-gradient(90deg,#9a6b1c,#fff3c4,#7a2fb8);box-shadow:0 0 14px var(--gold)}
+#trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:90}
+.stage{display:grid;place-items:center;width:min(320px,90vw);margin:0 auto;translate:calc(var(--mx,0)*14px) calc(var(--my,0)*10px)}
+.stage>*{grid-area:1/1}
+.stage::before{content:"";grid-area:1/1;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#f0c35aaa,#7a2fb855 55%,transparent 72%);filter:blur(14px);animation:halo 3s ease-in-out infinite alternate}
+@keyframes halo{to{transform:scale(1.2);opacity:.7}}
+.orbit{width:100%;overflow:visible;animation:spinr 50s linear infinite}
+.orbit text{font:700 15px 'Cinzel Decorative',serif;fill:#f0c35a;letter-spacing:3px;filter:drop-shadow(0 0 6px #f0c35a)}
+.rays{translate:calc(var(--mx,0)*-30px) calc(var(--my,0)*-20px)}
+h1{font-size:clamp(2.4rem,10vw,6.6rem);letter-spacing:.02em;filter:drop-shadow(0 0 28px #f0c35a77) drop-shadow(0 5px 0 #4a2e06)}
+section{border:2px solid transparent;background:linear-gradient(160deg,#2a1650e8,#120a21f2) padding-box,conic-gradient(from var(--ang),#9a6b1c,#fff3c4,#9a6b1c,#7a2fb8,#9a6b1c) border-box;animation:bord 9s linear infinite}
+@keyframes bord{to{--ang:360deg}}
+section.rv{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}
+section.rv.in{opacity:1;transform:none}
+h2{color:var(--gold2);text-shadow:0 0 20px #f0c35a99,0 3px 0 #4a2e06;font-size:1.7rem}
+button{position:relative;overflow:hidden}
+button::after{content:"";position:absolute;top:0;left:-130%;width:60%;height:100%;background:linear-gradient(100deg,transparent,#fff7,transparent);transform:skewX(-20deg);transition:left .7s}
+button:hover:not(:disabled)::after{left:150%}
+.wheelbox{isolation:isolate}
+.wheelbox::before{content:"";position:absolute;inset:-16%;border-radius:50%;z-index:-1;background:conic-gradient(#f0c35a00,#f0c35aaa,#7a2fb8cc,#f0c35a00 60%);filter:blur(28px);animation:spinr 7s linear infinite}
+.wheelbox.go::before{animation-duration:.9s}
+.bal{background:linear-gradient(#fff8d6,#f0c35a 55%,#a06a12);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px #f0c35a88)}
+.imgs img,.wheelbox{transition:transform .15s ease-out}
+.reels span{background:linear-gradient(#fff6dc,#e9d3a3 50%,#fff6dc);}
 </style>
 </head>
 <body>
+<div id="bot" class="modal"><div class="mbox"><div style="font-size:4rem">😀</div><h2 class="gold" style="justify-content:center">Перевірка на бота</h2><p>Імперія впускає лише живих підданих. Натисни кнопку, щоб увійти.</p><button id="botbtn" style="font-size:1.2rem;padding:12px 22px">Я не робот, я підданий 👑</button></div></div>
+<div id="adm" class="modal" hidden><div class="mbox">
+ <div id="alogin"><h2 class="gold" style="justify-content:center">Тронна зала</h2><label for="apw">Пароль</label><input id="apw" type="password" autocomplete="off"><div class="row" style="margin-top:12px;justify-content:center"><button id="apwgo">Увійти</button><button class="aclose">Закрити</button></div><div id="apwerr" class="lose"></div></div>
+ <div id="apanel" hidden>
+  <h2 class="gold" style="justify-content:center">Адмін-панель 👑</h2>
+  <div class="info" id="astat"></div>
+  <label for="au">Підданий</label><select id="au"></select>
+  <label for="aamt">Кількість веріті</label><input id="aamt" type="number" value="100">
+  <div class="row"><button data-a="give">Дати</button><button data-a="take">Забрати</button><button data-a="set">Встановити</button><button data-a="me">Вибрати себе</button></div>
+  <div class="row"><button data-a="god">⚡ Режим бога</button><button data-a="ban">🚫 Бан / розбан</button><button data-a="rp">Скинути промо</button><button data-a="del">🗑 Видалити</button></div>
+  <div class="sub">Для всіх підданих</div>
+  <div class="row"><button data-a="rain">🌧 Дощ веріті (кількість вище)</button><button data-a="gold">✨ Золота година +15%</button><button data-a="party">🎉 Свято</button></div>
+  <label for="atxt">Оголошення на весь сайт</label><input id="atxt" maxlength="120">
+  <div class="row"><button data-a="ann">Оголосити</button><button data-a="annx">Прибрати</button></div>
+  <div id="aout"></div><div class="row" style="justify-content:center"><button class="aclose">Закрити</button></div>
+ </div></div></div>
+<button id="admbtn">👑 Адмін</button>
+<div id="prog"></div><canvas id="trail"></canvas>
 <canvas id="dust"></canvas><div id="flash"></div>
 <header>
   <div class="rays"></div>
-  <div class="king" id="king" title="Торкнись короля">😀</div>
+  <div class="stage"><svg class="orbit" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="oc" d="M150,150 m-118,0 a118,118 0 1,1 236,0 a118,118 0 1,1 -236,0"/></defs><circle cx="150" cy="150" r="98" fill="none" stroke="#f0c35a66" stroke-dasharray="2 9" stroke-width="2"/><text><textPath href="#oc" textLength="730">✦ ІМПЕРІЯ ВЕРІТІ ✦ ЄДНІСТЬ ✦ СИЛА ✦ ВЕЛИЧ </textPath></text></svg>
+  <div class="king" id="king" title="Торкнись короля">😀</div></div>
   <h1 class="gold">Імперія Веріті</h1>
   <div class="motto">ЄДНІСТЬ · СИЛА · ВЕЛИЧ</div>
   <div class="ticker"><div>👑 СЛАВА ІМПЕРІЇ ВЕРІТІ! ✦ ВЕЛИКА ІМПЕРІЯ ДЛЯ ВЕЛИКИХ ЛЮДЕЙ! ✦ РАЗОМ МИ СТВОРИМО НАЙСИЛЬНІШУ ДЕРЖАВУ! ✦ АРТЬОМА ТУТ НЕМАЄ ✦ ІМПЕРІЯ ВЕРІТІ — ТВІЙ ДІМ! 👑</div></div>
 </header>
 <main>
+<div id="ann"></div>
 <section id="wallet">
   <div class="bar">
     <div><div class="cin" id="who">Підданий</div><div class="title" id="rank">…</div></div>
@@ -128,6 +188,27 @@ ol{padding:0;list-style:none;margin:0}
   </div>
 </section>
 
+<section>
+  <h2>Ігрові зали</h2>
+  <label for="bet2">Ставка для всіх ігор нижче, веріті</label><input id="bet2" type="number" min="10" step="10" value="50" inputmode="numeric">
+  <div class="sub">Автомат «Три корони»</div>
+  <div class="reels"><span id="r0">👑</span><span id="r1">👑</span><span id="r2">👑</span></div>
+  <div class="info" style="text-align:center">Три однакові — виграш: 🍋×3 🍒×4 😀×6 💎×12 👑×25</div>
+  <div class="row" style="margin-top:10px"><button class="g2" data-g="slot">Крутити автомат</button></div>
+  <div class="sub">Монета імператора (×2)</div>
+  <div class="reels"><span id="coin">🪙</span></div>
+  <div class="row"><button class="g2" data-g="heads">Орел</button><button class="g2" data-g="tails">Решка</button></div>
+  <div class="sub">Королівські кубики (сума 10+ — ×5)</div>
+  <div class="reels"><span id="d0">⚀</span><span id="d1">⚀</span></div>
+  <div class="row"><button class="g2" data-g="dice">Кинути кубики</button></div>
+  <div id="msg2" style="min-height:2.5em;text-align:center;margin-top:12px;font-size:1.2rem"></div>
+</section>
+<section>
+  <h2>Королівський указ</h2>
+  <p style="text-align:center">Раз на добу імператор видає указ — і щедро винагороджує слухняних.</p>
+  <div class="row" style="justify-content:center"><button id="decree">📜 Отримати указ дня</button></div>
+  <div id="decmsg" style="text-align:center;margin-top:12px;min-height:2em"></div>
+</section>
 <section>
   <h2>Найзаможніші піддані</h2>
   <ol id="lb"><li>Завантаження…</li></ol>
@@ -219,14 +300,15 @@ let rot=0,spinning=false;
 /* ---------- логіка ---------- */
 function rankOf(b){let r=RANKS[0][1];for(const [m,n] of RANKS)if(b>=m)r=n;return r}
 function promoActive(u){return u&&u.promoUntil&&u.promoUntil>Date.now()}
-function chanceFor(bet,u){let c=50-2*Math.floor(bet/100);c=Math.max(5,c);if(promoActive(u))c+=10;return Math.min(c,90)}
+let GOLD=0,PARTY0=0;
+function chanceFor(bet,u){if(u&&u.god)return 100;let c=50-2*Math.floor(bet/100);c=Math.max(5,c);if(promoActive(u))c+=10;if(GOLD>Date.now())c+=15;return Math.min(c,90)}
 function render(){
   const u=ME.data;countTo(u.balance);$("who").textContent=u.name;$("rank").textContent=rankOf(u.balance);
   const bet=Math.max(0,Math.floor(+$("bet").value||0));$("chance").textContent=chanceFor(bet,u)+"%";
   const pi=$("promoinfo");
   if(promoActive(u)){const m=Math.ceil((u.promoUntil-Date.now())/60000);pi.innerHTML='<span class="promoon">✨ +10% до шансу ще '+m+' хв</span>'}
-  else pi.textContent=u.promoUsed?"Промокод уже використано.":"";
-  $("spin").disabled=spinning||u.balance<10;
+  else pi.textContent=(u.promoCount||0)>=2?"Промокод використано 2/2.":"";
+  $("spin").disabled=spinning||u.balance<10||!!u.banned;if(u.banned)$("status").textContent="🚫 Тебе вигнано з імперії.";
 }
 setInterval(()=>ME&&render(),20000);
 function fx(emoji,n){for(let i=0;i<n;i++){const s=document.createElement("span");s.className="fx";s.textContent=emoji;s.style.left=Math.random()*100+"vw";s.style.animationDelay=Math.random()*.8+"s";document.body.appendChild(s);setTimeout(()=>s.remove(),3600)}}
@@ -235,6 +317,7 @@ function say(t,cls){const m=$("msg");m.textContent=t;m.className=cls||""}
 async function spin(){
   if(spinning)return;
   const u=ME.data,bet=Math.floor(+$("bet").value||0);
+  if(u.banned)return say("Тебе вигнано з імперії.","lose");
   if(bet<10)return say("Мінімальна ставка — 10 веріті.","lose");
   if(bet>u.balance)return say("У скарбниці немає стільки веріті.","lose");
   const chance=chanceFor(bet,u),win=Math.random()*100<chance;
@@ -261,14 +344,10 @@ async function applyPromo(){
   const code=$("code").value.trim(),u=ME.data;
   if(!code)return;
   if(code!==PROMO)return say("Такого коду немає в архівах імперії.","lose");
-  if(u.promoUsed)return say("Ти вже використав свій промокод.","lose");
-  if(online){ // код одноразовий для всієї імперії
-    let ok=false;
-    await fdb.ref("promos/"+h53(PROMO)).transaction(c=>c?undefined:{by:ME.id,at:Date.now()},(e,c)=>{ok=c});
-    if(!ok)return say("Цей код уже вжив інший підданий.","lose");
-  }
-  const nu=await store.update(c=>{c.promoUsed=true;c.promoUntil=Date.now()+HOUR;return c});
-  if(nu){ME.data=nu;say("Код прийнято! +10% до шансу на годину ✨","win");fx("✨",20);render()}
+  if((u.promoCount||0)>=2)return say("Ти вже використав цей код двічі.","lose");
+  if(promoActive(u))return say("Бонус уже діє — дочекайся кінця.","lose");
+  const nu=await store.update(c=>{if((c.promoCount||0)>=2)return;c.promoCount=(c.promoCount||0)+1;c.promoUsed=true;c.promoUntil=Date.now()+HOUR;return c});
+  if(nu){ME.data=nu;say("Код прийнято ("+nu.promoCount+"/2)! +10% на годину ✨","win");fx("✨",20);render()}
   $("code").value="";
 }
 
@@ -303,7 +382,7 @@ async function init(){
   $("nick").value=data.name;
   $("status").textContent=data.spins?"З поверненням до імперії!":"Ласкаво просимо! Тобі подаровано "+START+" веріті — бонус дається лише раз.";
   $("devinfo").textContent=(online?"🟢 Підключено до Firebase":"🟡 Офлайн-режим (дані лише в цьому браузері)")+" · ID пристрою "+id.slice(0,6);
-  render();loadLB();
+  render();loadLB();if(online)startSync();
 }
 
 $("spin").onclick=spin;$("apply").onclick=applyPromo;
@@ -331,7 +410,158 @@ function flash(t){const f=$("flash");f.textContent=t;f.classList.remove("on");vo
   for(let i=0;i<70;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.4,v:Math.random()*.5+.15,p:Math.random()*6});
   (function f(t){x.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;p.x+=Math.sin(t/1500+p.p)*.3;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
     x.globalAlpha=.35+.35*Math.sin(t/600+p.p);x.fillStyle="#f0c35a";x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}requestAnimationFrame(f)})(0)})();
-init();
+
+/* ---------- синхронізація та конфіг ---------- */
+function startSync(){
+  uref.on("value",s=>{const v=s.val();if(v&&ME&&!spinning&&!busy2){ME.data=v;render()}});
+  fdb.ref("config").on("value",s=>{const c=s.val()||{};GOLD=c.golden||0;
+    const a=$("ann");a.textContent=c.announce?"📢 "+c.announce:"";a.style.display=c.announce?"block":"none";
+    if(PARTY0&&c.party>PARTY0){fx("👑",20);fx("😀",20);flash("СВЯТО В ІМПЕРІЇ!")}
+    PARTY0=c.party||PARTY0||1;if(ME)render()});
+}
+/* ---------- ігри ---------- */
+let busy2=false;
+const SYM=[["🍋",3,40],["🍒",4,30],["😀",6,18],["💎",12,9],["👑",25,3]],DICE="⚀⚁⚂⚃⚄⚅";
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+function g2msg(t,c){const m=$("msg2");m.textContent=t;m.className=c||""}
+function boost(){const u=ME.data;return u.god?100:(promoActive(u)?10:0)+(GOLD>Date.now()?15:0)}
+async function play(kind){
+  if(busy2||!ME)return;const u=ME.data,bet=Math.max(0,Math.floor(+$("bet2").value||0));
+  if(u.banned)return g2msg("Тебе вигнано з імперії.","lose");
+  if(bet<10)return g2msg("Мінімальна ставка — 10 веріті.","lose");
+  if(bet>u.balance)return g2msg("Недостатньо веріті.","lose");
+  busy2=true;document.querySelectorAll(".g2").forEach(b=>b.disabled=true);g2msg("…");
+  let mult=0,txt="";const bs=boost()/100;
+  if(kind==="slot"){
+    const win=Math.random()<.16+bs;let r;
+    if(win){let t=Math.random()*SYM.reduce((a,x)=>a+x[2],0),s=SYM[0];for(const x of SYM){if((t-=x[2])<0){s=x;break}}r=[s[0],s[0],s[0]];mult=s[1]}
+    else{do{r=[pick(SYM)[0],pick(SYM)[0],pick(SYM)[0]]}while(r[0]===r[1]&&r[1]===r[2])}
+    const st=[0,0,0],t0=Date.now();
+    const iv=setInterval(()=>{for(let i=0;i<3;i++)if(!st[i])$("r"+i).textContent=pick(SYM)[0]},70);
+    for(let i=0;i<3;i++){await sleep(i?500:800);st[i]=1;$("r"+i).textContent=r[i]}
+    clearInterval(iv);txt=win?"Три "+r[0]+"! ×"+mult:"Не збіглось.";
+  }else if(kind==="dice"){
+    const win=Math.random()<.17+bs;let d;
+    if(win)d=pick([[4,6],[5,5],[6,4],[5,6],[6,5],[6,6]]);else do{d=[1+Math.floor(Math.random()*6),1+Math.floor(Math.random()*6)]}while(d[0]+d[1]>=10);
+    const iv=setInterval(()=>{$("d0").textContent=pick(DICE);$("d1").textContent=pick(DICE)},80);
+    await sleep(1100);clearInterval(iv);$("d0").textContent=DICE[d[0]-1];$("d1").textContent=DICE[d[1]-1];
+    mult=win?5:0;txt="Сума "+(d[0]+d[1])+(win?" — виграш ×5!":".");
+  }else{
+    const win=Math.random()<.48+bs,face=kind==="heads"?"🦅":"👑",other=kind==="heads"?"👑":"🦅";
+    const iv=setInterval(()=>{$("coin").textContent=pick(["🪙","🦅","👑"])},90);
+    await sleep(1000);clearInterval(iv);$("coin").textContent=win?face:other;mult=win?2:0;txt=win?"Вгадав! ×2":"Не вгадав.";
+  }
+  const delta=Math.round(bet*mult)-bet;
+  const nu=await store.update(c=>{if(c.banned||c.balance<bet)return;c.balance+=delta;c.spins=(c.spins||0)+1;return c});
+  busy2=false;document.querySelectorAll(".g2").forEach(b=>b.disabled=false);
+  if(!nu){g2msg("Ставку відхилено.","lose");return}
+  ME.data=nu;
+  if(mult){g2msg(txt+" +"+(Math.round(bet*mult))+" веріті 😀","win");fx("😀",18);if(mult>=12)flash("ДЖЕКПОТ!")}else g2msg(txt+" −"+bet+" веріті 💀","lose");
+  render();loadLB();
+}
+document.querySelectorAll(".g2").forEach(b=>b.onclick=()=>play(b.dataset.g));
+/* ---------- королівський указ ---------- */
+const DEC=["Указ: усім підданим усміхатись!","Указ: Артьому вхід заборонено.","Указ: кожен четвер — свято короля.","Указ: податок на сміх скасовано.","Указ: смайлик — символ влади.","Указ: хто крутить колесо, той молодець.","Указ: корона належить тому, хто її тримає."];
+$("decree").onclick=async()=>{
+  const u=ME.data,left=(u.decreeAt||0)+864e5-Date.now();
+  if(left>0)return $("decmsg").textContent="Імператор відпочиває. Наступний указ через "+Math.ceil(left/36e5)+" год.";
+  const r=20+Math.floor(Math.random()*8)*10,t=pick(DEC);
+  const nu=await store.update(c=>{if((c.decreeAt||0)+864e5>Date.now())return;c.decreeAt=Date.now();c.balance+=r;return c});
+  if(nu){ME.data=nu;$("decmsg").textContent="📜 "+t+" Нагорода: +"+r+" веріті.";fx("📜",10);render()}
+};
+/* ---------- адмін-панель ---------- */
+const AH="9c216dc17216e57dd890ee492cfb372aba55f5f7af557cf79af72d4093d082a2";
+let AU={};
+async function sha(t){try{const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}catch(e){return""}}
+function closeAdm(){$("adm").hidden=true}
+document.querySelectorAll(".aclose").forEach(b=>b.onclick=closeAdm);
+$("admbtn").onclick=()=>{$("adm").hidden=false;$("apw").value="";$("apwerr").textContent=""};
+$("apwgo").onclick=async()=>{
+  if(await sha($("apw").value)!==AH){$("apwerr").textContent="Невірний пароль. Варту повідомлено.";return}
+  $("alogin").hidden=true;$("apanel").hidden=false;aLoad();
+};
+async function aLoad(){
+  let all={};
+  if(online){const s=await fdb.ref("users").once("value");all=s.val()||{}}else all={[ME.id]:ME.data};
+  AU=all;const sel=$("au"),keep=sel.value;sel.innerHTML="";let tot=0,sp=0,n=0;
+  Object.entries(all).sort((a,b)=>(b[1].balance||0)-(a[1].balance||0)).forEach(([id,u])=>{
+    n++;tot+=u.balance||0;sp+=u.spins||0;const o=document.createElement("option");o.value=id;
+    o.textContent=(id===ME.id?"★ ":"")+u.name+" — "+(u.balance||0)+(u.banned?" 🚫":"")+(u.god?" ⚡":"")+" · "+(u.ip||"?");sel.appendChild(o)});
+  if(keep&&all[keep])sel.value=keep;
+  $("astat").textContent="Підданих: "+n+" · Веріті в обігу: "+tot+" · Всього ігор: "+sp+(online?"":" · офлайн-режим");
+}
+async function aUpdate(id,fn){
+  if(online)await fdb.ref("users/"+id).transaction(c=>c?fn(c):c);
+  else if(id===ME.id){const nu=await store.update(fn);if(nu){ME.data=nu;render()}}
+  await aLoad();
+}
+$("apanel").onclick=async e=>{
+  const a=e.target.dataset.a;if(!a)return;
+  const id=$("au").value,amt=Math.floor(+$("aamt").value||0),out=$("aout");out.textContent="";
+  const need=["rain","gold","party","ann","annx"].includes(a);
+  if(need&&!online){out.textContent="Для цього потрібен Firebase (онлайн).";return}
+  try{
+    if(a==="me"){$("au").value=ME.id;return}
+    if(a==="give")await aUpdate(id,c=>{c.balance=(c.balance||0)+amt;return c});
+    if(a==="take")await aUpdate(id,c=>{c.balance=Math.max(0,(c.balance||0)-amt);return c});
+    if(a==="set")await aUpdate(id,c=>{c.balance=Math.max(0,amt);return c});
+    if(a==="god")await aUpdate(id,c=>{c.god=!c.god;return c});
+    if(a==="ban")await aUpdate(id,c=>{c.banned=!c.banned;return c});
+    if(a==="rp")await aUpdate(id,c=>{c.promoCount=0;c.promoUntil=0;return c});
+    if(a==="del"){if(!confirm("Видалити підданого назавжди?"))return;if(online)await fdb.ref("users/"+id).remove();else localStorage.removeItem(LS+id);await aLoad()}
+    if(a==="rain"){const up={};Object.entries(AU).forEach(([k,u])=>up[k+"/balance"]=(u.balance||0)+amt);await fdb.ref("users").update(up);await aLoad()}
+    if(a==="gold")await fdb.ref("config/golden").set(Date.now()+HOUR);
+    if(a==="party")await fdb.ref("config/party").set(Date.now());
+    if(a==="ann")await fdb.ref("config/announce").set($("atxt").value.trim());
+    if(a==="annx")await fdb.ref("config/announce").set("");
+    out.textContent="Готово ✔";
+  }catch(err){out.textContent="Помилка: "+err.message;out.style.color="#ff9a9a"}
+};
+/* ---------- перевірка на бота ---------- */
+function gate(){
+  const bad=navigator.webdriver||/headless|bot|crawl|spider|lighthouse|preview|phantom/i.test(navigator.userAgent);
+  if(bad){$("bot").innerHTML='<div class="mbox"><div style="font-size:4rem">🤖</div><p>Схоже, ти робот. Імперія тебе не впускає.</p></div>';return}
+  if(sessionStorage.getItem("veriti_ok")){$("bot").remove();init();return}
+  $("botbtn").onclick=e=>{if(!e.isTrusted)return;sessionStorage.setItem("veriti_ok","1");$("bot").remove();init()};
+}
+
+/* ---------- ВАУ-ефекти ---------- */
+(function(){
+  const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,fine=matchMedia("(pointer:fine)").matches;
+  const root=document.documentElement;
+  // прогрес прокручування
+  addEventListener("scroll",()=>{const h=document.documentElement;$("prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+"%"},{passive:true});
+  if(calm)return;
+  // поява секцій
+  if("IntersectionObserver" in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.08});
+    document.querySelectorAll("section:not(#wallet)").forEach(x=>{x.classList.add("rv");io.observe(x)});
+  }
+  // золоті іскри за курсором і вибух при кліку
+  const c=$("trail"),x=c.getContext("2d");let W,H,P=[];
+  function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener("resize",rs);
+  function add(px,py,n,burst){for(let i=0;i<n;i++){const a=Math.random()*6.28,v=burst?Math.random()*5+1:Math.random()*1.2;
+    P.push({x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v-(burst?0:.3),l:1,s:Math.random()*5+2,h:Math.random()<.3?270:45})}}
+  addEventListener("pointermove",e=>{add(e.clientX,e.clientY,fine?2:1)});
+  addEventListener("pointerdown",e=>add(e.clientX,e.clientY,22,true));
+  (function f(){x.clearRect(0,0,W,H);
+    for(let i=P.length-1;i>=0;i--){const p=P[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.05;p.l-=.022;
+      if(p.l<=0){P.splice(i,1);continue}
+      x.globalAlpha=p.l;x.fillStyle="hsl("+p.h+",95%,65%)";x.shadowColor=x.fillStyle;x.shadowBlur=10;
+      x.beginPath();const r=p.s*p.l;x.moveTo(p.x,p.y-r*1.6);x.lineTo(p.x+r*.4,p.y-r*.4);x.lineTo(p.x+r*1.6,p.y);x.lineTo(p.x+r*.4,p.y+r*.4);x.lineTo(p.x,p.y+r*1.6);x.lineTo(p.x-r*.4,p.y+r*.4);x.lineTo(p.x-r*1.6,p.y);x.lineTo(p.x-r*.4,p.y-r*.4);x.fill()}
+    if(P.length>400)P.splice(0,P.length-400);requestAnimationFrame(f)})();
+  if(!fine)return;
+  // паралакс шапки
+  addEventListener("pointermove",e=>{root.style.setProperty("--mx",(e.clientX/innerWidth-.5).toFixed(3));root.style.setProperty("--my",(e.clientY/innerHeight-.5).toFixed(3))});
+  // 3D-нахил фото й колеса
+  document.querySelectorAll(".imgs img,.wheelbox").forEach(el=>{
+    el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+      el.style.transform="perspective(700px) rotateY("+px*16+"deg) rotateX("+(-py*16)+"deg) scale(1.04)"});
+    el.addEventListener("pointerleave",()=>el.style.transform="");
+  });
+})();
+gate();
 </script>
 </body>
 </html>
