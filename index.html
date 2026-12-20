@@ -518,6 +518,98 @@ section,.cc,.mp-pl,.lobby-row,.cwrap{contain:layout style}
 .sync-devs{margin:10px 0;text-align:left;font-size:.82rem;opacity:.9}
 .sync-dev{padding:6px 10px;margin:4px 0;border-radius:10px;background:#00000044;border:1px solid #f0c35a33;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
 
+
+/* ===== МЕГА-АДМІНКА 100+ ФІШОК + ТЕКСТ НА ВЕСЬ ЕКРАН ВСІМ ===== */
+#fsBroad{position:fixed;inset:0;z-index:11000;display:grid;place-items:center;padding:24px;text-align:center;background:#0a0414ee;opacity:0;transition:opacity .45s ease;overflow:hidden}
+#fsBroad.on{opacity:1}
+#fsBroad .fsb-txt{font:900 clamp(2rem,8vw,5.4rem)/1.12 'Unbounded','Cinzel Decorative',sans-serif;color:#fff3c4;text-shadow:0 0 36px #f0c35a,0 8px 0 #4a2e06;max-width:92vw;word-wrap:break-word;animation:bwp .65s cubic-bezier(.2,1.4,.4,1) both}
+#fsBroad .fsb-sub{margin-top:16px;font:700 .95rem Manrope,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#f0c35acc}
+#fsBroad.s-red{background:radial-gradient(circle,#7a0a1eee,#180205fa)}
+#fsBroad.s-red .fsb-txt{color:#ffd2d2;text-shadow:0 0 36px #ff2b2b,0 6px 0 #4a0505;animation:bwp .5s both,pulse2 .6s infinite}
+#fsBroad.s-neon{background:radial-gradient(circle,#0b2a4aee,#030814fa)}
+#fsBroad.s-neon .fsb-txt{color:#7afcff;text-shadow:0 0 30px #00e5ff,0 0 60px #7a2fb8}
+#fsBroad.s-matrix{background:#020d04f5}
+#fsBroad.s-matrix .fsb-txt{color:#4dff73;font-family:ui-monospace,monospace!important;text-shadow:0 0 24px #00ff44}
+#fsBroad.s-rainbow .fsb-txt{background:linear-gradient(90deg,#ff3b3b,#ffd23f,#3ddc84,#3db8ff,#b04dff,#ff3b3b);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rqa 2.4s linear infinite}
+#fsBroad.s-glitch .fsb-txt{text-shadow:-4px 0 #ff0044,4px 0 #00eeff;animation:glt .18s steps(2) infinite}
+#fsBroad.s-bsod{background:#0044b8!important}
+#fsBroad.s-bsod .fsb-txt{font-family:ui-monospace,monospace!important;font-size:clamp(1.3rem,4.5vw,2.6rem);text-shadow:none;color:#fff}
+#fsBroad .fsb-x{position:absolute;top:18px;right:18px;padding:8px 14px!important;font-size:1rem}
+
+.mega-box{margin-top:14px;border:1px solid #f0c35a55;border-radius:16px;background:#00000044;padding:10px}
+.mega-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.mega-tabs button{font-size:.78rem!important;padding:5px 10px!important}
+.mega-tabs button.on{background:linear-gradient(135deg,var(--gold2),var(--gold))!important;color:#23140a!important}
+.mega-grid{display:flex;flex-wrap:wrap;gap:5px;max-height:240px;overflow:auto;padding:4px 0}
+.mega-grid button{font-size:.74rem!important;padding:5px 9px!important;border-radius:10px!important}
+.mega-grid button.on{background:linear-gradient(135deg,#6ff08e,#1f9a4a)!important;color:#081c10!important;border-color:#fff!important}
+
+/* Live FX classes (60+!) */
+html.mx-matrix body{background:#020d04!important;color:#5cff7f!important}
+html.mx-thermal{filter:invert(.9) hue-rotate(155deg) saturate(2.2)}
+html.mx-night{filter:sepia(1) hue-rotate(70deg) saturate(2.6) brightness(.9)}
+html.mx-vapor{filter:hue-rotate(285deg) saturate(1.8) contrast(1.1)}
+html.mx-blood{filter:sepia(1) hue-rotate(-50deg) saturate(3)}
+html.mx-frost{filter:hue-rotate(165deg) brightness(1.08) contrast(1.05)}
+html.mx-pixel{image-rendering:pixelated;filter:contrast(1.35) saturate(1.4)}
+html.mx-swap{filter:hue-rotate(120deg)}
+html.mx-swap2{filter:hue-rotate(210deg)}
+html.mx-highc{filter:contrast(1.85)}
+html.mx-dim{filter:brightness(.55)}
+html.mx-bright{filter:brightness(1.35)}
+html.mx-disco body{animation:mxd .45s linear infinite}@keyframes mxd{0%{filter:hue-rotate(0)}50%{filter:hue-rotate(180deg) saturate(2)}100%{filter:hue-rotate(360deg)}}
+html.mx-pulse main{animation:mxp 1.2s ease-in-out infinite}@keyframes mxp{50%{transform:scale(1.025)}}
+html.mx-heart main{animation:mxh .9s ease-in-out infinite}@keyframes mxh{15%{transform:scale(1.03)}30%{transform:scale(1)}45%{transform:scale(1.02)}}
+html.mx-jelly button{animation:mxj 1.1s ease-in-out infinite}@keyframes mxj{25%{transform:scale(1.06,.92)}50%{transform:scale(.94,1.07)}75%{transform:scale(1.02,.98)}}
+html.mx-float section{animation:mxf 3.2s ease-in-out infinite}@keyframes mxf{50%{transform:translateY(-8px)}}
+html.mx-quake main{animation:mxq .14s steps(2) infinite}@keyframes mxq{0%{transform:translate(-5px,3px)}50%{transform:translate(5px,-3px)}}
+html.mx-tiltR main{transform:rotate(2.2deg)}
+html.mx-skew main{transform:skewX(-3deg)}
+html.mx-zoom main{transform:scale(1.08)}
+html.mx-mini main{transform:scale(.82)}
+html.mx-upsideH header{transform:rotate(180deg)}
+html.mx-mirrTxt body{direction:rtl}
+html.mx-revTick .ticker div{animation-direction:reverse!important}
+html.mx-fastTick .ticker div{animation-duration:6s!important}
+html.mx-stopTick .ticker div{animation-play-state:paused!important}
+html.mx-tinyKing #king{transform:scale(.45)!important}
+html.mx-megaKing #king{transform:scale(1.85)!important}
+html.mx-ghostKing #king{opacity:.28}
+html.mx-bounceKing #king{animation:bn .45s infinite!important}
+html.mx-giantWheel .wheelbox{transform:scale(1.22)}
+html.mx-miniWheel .wheelbox{transform:scale(.68)}
+html.mx-spinWheel #wheel{animation:sp 4s linear infinite!important}
+html.mx-neonBox section{outline:2px solid #00ffff!important;box-shadow:0 0 28px #00ffffaa!important}
+html.mx-redBox section{outline:2px solid #ff3b3b!important;box-shadow:0 0 28px #ff3b3baa!important}
+html.mx-goldBox section{box-shadow:0 0 42px #f0c35a!important}
+html.mx-dashed section{border-style:dashed!important;outline:2px dashed #fff!important}
+html.mx-cinema::before,html.mx-cinema::after{content:"";position:fixed;left:0;right:0;height:9vh;background:#000;z-index:260;pointer-events:none}
+html.mx-cinema::before{top:0}html.mx-cinema::after{bottom:0}
+html.mx-hideBtns button:not(#admbtn):not(.fsb-x):not(.aclose){opacity:.08!important}
+html.mx-bigBtns button{font-size:1.18em!important}
+html.mx-caps *{text-transform:uppercase!important}
+html.mx-lower *{text-transform:lowercase!important}
+html.mx-italic *{font-style:italic!important}
+html.mx-wide *{letter-spacing:.14em!important}
+html.mx-blinkBtn button:not(#admbtn){animation:pulse2 .55s infinite}
+html.mx-sway header{animation:evw 2.2s ease-in-out infinite}
+html.mx-siren::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:240;animation:mxsir .5s infinite}@keyframes mxsir{0%{box-shadow:inset 0 0 120px #ff002299}50%{box-shadow:inset 0 0 120px #0055ff99}}
+html.mx-scan::after{content:"";position:fixed;left:0;right:0;height:4px;background:#00ffcc;box-shadow:0 0 20px #00ffcc;z-index:255;pointer-events:none;animation:mxsc 2.8s linear infinite}@keyframes mxsc{from{top:0}to{top:100vh}}
+html.mx-bwFade{filter:grayscale(1) contrast(1.25)}
+html.mx-velvet body{background:radial-gradient(circle,#4a0e2e,#14020b)!important}
+html.mx-goldBg body{background:radial-gradient(circle,#6b4b08,#1a1102)!important}
+html.mx-cyber body{background:linear-gradient(180deg,#050112,#1c0540 50%,#030e24)!important}
+html.mx-shakeKing #king{animation:glt .12s steps(2) infinite!important}
+html.mx-blurSec section{filter:blur(2px)}
+html.mx-noBorder section{border:0!important;box-shadow:none!important}
+html.mx-roundSec section{border-radius:60px!important}
+html.mx-sharpSec *{border-radius:0!important}
+html.mx-goldTxt *{color:#ffe27a!important}
+html.mx-pinkTxt *{color:#ff8ad8!important}
+html.mx-cyanTxt *{color:#7afcff!important}
+html.mx-greenTxt *{color:#6ff08e!important}
+html.mx-redTxt *{color:#ff7a7a!important}
+
 </style>
 </head>
 <body>
@@ -569,6 +661,39 @@ section,.cc,.mp-pl,.lobby-row,.cwrap{contain:layout style}
   <div class="sub">Модератор (щоб людина спробувала адмінку)</div><div class="row"><select id="amt"><option value="600000">10 хвилин</option><option value="1800000">30 хвилин</option><option value="3600000">1 година</option><option value="21600000">6 годин</option><option value="86400000">24 години</option></select><button data-a="modg">🛡 Дати модера</button><button data-a="modx">Зняти</button></div>
   <div class="sub">Секретний зал 50/50 (Тільки адмін)</div><div class="row"><button data-a="open5050">🎲 Відкрити / сховати зал 50/50</button></div>
   <div class="sub">Колекційні карти</div><div class="row"><select id="acard"></select><button data-a="cgive">🎴 Видати карту</button><button data-a="ctake">Забрати карту</button></div>
+    <div class="sub">📢 Текст на весь екран ВСІМ користувачам</div>
+  <input id="fsTxt" maxlength="140" placeholder="Введи текст, який побачать усі…">
+  <div class="row" style="margin:6px 0">
+    <select id="fsStyle" style="max-width:190px">
+      <option value="gold">👑 Золотий царський</option>
+      <option value="red">🚨 Червона тривога</option>
+      <option value="neon">💠 Неоновий</option>
+      <option value="matrix">🟢 Матриця</option>
+      <option value="rainbow">🌈 Веселка</option>
+      <option value="glitch">⚡ Глітч</option>
+      <option value="bsod">💻 Синій екран (BSOD)</option>
+    </select>
+    <select id="fsDur" style="max-width:140px">
+      <option value="4000">4 сек</option>
+      <option value="7000" selected>7 сек</option>
+      <option value="12000">12 сек</option>
+      <option value="0">До закриття</option>
+    </select>
+  </div>
+  <div class="row"><button type="button" id="fsSend">📢 Показати ВСІМ</button><button type="button" id="fsClear">Прибрати у всіх</button></div>
+
+  <div class="mega-box">
+    <div class="sub" style="margin-top:2px">🎭 Мега-адмінка: 100+ фішок і приколів</div>
+    <div class="mega-tabs" id="megaTabs">
+      <button type="button" data-mtab="fx" class="on">🎨 Візуальні (60)</button>
+      <button type="button" data-mtab="ev">⚡ Події й рофли (25)</button>
+      <button type="button" data-mtab="ctl">👑 Керування (20)</button>
+    </div>
+    <div class="mega-grid" id="megaFx"></div>
+    <div class="mega-grid" id="megaEv" hidden></div>
+    <div class="mega-grid" id="megaCtl" hidden></div>
+    <div class="row" style="margin-top:8px"><button type="button" id="megaResetAll">♻ Вимкнути всі 100+ приколів</button></div>
+  </div>
   <div id="aout"></div><div class="row" style="justify-content:center"><button class="aclose">Закрити</button></div>
  </div></div></div>
 <div id="mt" class="modal" hidden style="z-index:110"><div class="mbox"><div style="font-size:4rem">🛠</div><h2 class="gold" style="justify-content:center">Технічні роботи</h2><p>Імперія оновлюється. Повернись трохи згодом.</p></div></div>
@@ -3402,6 +3527,213 @@ if(sLink)sLink.onclick=async()=>{
   }
   sLink.disabled=false;
 };
+})();
+</script>
+
+
+<script>
+(()=>{
+const _$=id=>document.getElementById(id);
+
+/* --- Повноекранний текст ВСІМ користувачам --- */
+let fsTimer=null,lastFsId=0;
+window.showFsBroad=function(text,style,dur){
+  if(!text)return;
+  let ov=_$("fsBroad");
+  if(ov)ov.remove();
+  clearTimeout(fsTimer);
+  ov=document.createElement("div");
+  ov.id="fsBroad";
+  ov.className="s-"+(style||"gold");
+  ov.innerHTML='<div><div class="fsb-txt">'+String(text).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))+'</div><div class="fsb-sub">👑 ІМПЕРІЯ ВЕРІТІ</div></div><button type="button" class="fsb-x" id="fsbClose">✕</button>';
+  document.body.appendChild(ov);
+  requestAnimationFrame(()=>ov.classList.add("on"));
+  const kill=()=>{clearTimeout(fsTimer);ov.classList.remove("on");setTimeout(()=>ov.remove(),450)};
+  _$("fsbClose").onclick=kill;
+  ov.onclick=e=>{if(e.target===ov)kill()};
+  if(dur>0)fsTimer=setTimeout(kill,dur);
+};
+window.clearFsBroad=function(){clearTimeout(fsTimer);const ov=_$("fsBroad");if(ov)ov.remove()};
+
+const fsSend=_$("fsSend"),fsClear=_$("fsClear");
+if(fsSend)fsSend.onclick=async()=>{
+  const text=_$("fsTxt").value.trim();if(!text)return;
+  const style=_$("fsStyle").value,dur=parseInt(_$("fsDur").value)||0,id=Date.now();
+  window.showFsBroad(text,style,dur);
+  if(online&&fdb){
+    try{await fdb.ref("config/fsBroadcast").set({text,style,dur,id})}catch(e){}
+  }
+  _$("aout").textContent="📢 Показано ВСІМ на весь екран!";
+};
+if(fsClear)fsClear.onclick=async()=>{
+  window.clearFsBroad();
+  if(online&&fdb){try{await fdb.ref("config/fsBroadcast").remove()}catch(e){}}
+  _$("aout").textContent="✔ Повідомлення прибрано у всіх";
+};
+
+/* --- 60 візуальних фішок (перемикаються для всіх) --- */
+const FX60=[
+  ["matrix","🟢 Матриця"],["thermal","🌡 Тепловізор"],["night","🌙 Нічний прилад"],["vapor","🌴 Вейпорвейв"],
+  ["blood","🩸 Кривавий місяць"],["frost","❄ Мороз"],["pixel","👾 Піксель"],["swap","🎨 Зміна кольорів 1"],
+  ["swap2","🎨 Зміна кольорів 2"],["highc","◑ Високий контраст"],["dim","🔅 Темніше"],["bright","🔆 Яскравіше"],
+  ["disco","🪩 Дискотека"],["pulse","💓 Пульс сторінки"],["heart","❤ Серцебиття"],["jelly","🍮 Желе-кнопки"],
+  ["float","🎈 Плаваючі блоки"],["quake","🌋 Землетрус"],["tiltR","📐 Нахил вправо"],["skew","↗ Скошений сайт"],
+  ["zoom","🔍 Зум 108%"],["mini","🐜 Міні 82%"],["upsideH","🙃 Шапка догори"],["mirrTxt","🪞 RTL текст"],
+  ["revTick","⏪ Зворотний рядок"],["fastTick","⚡ Швидкий рядок"],["stopTick","⏸ Стоп рядок"],["tinyKing","🤏 Малий король"],
+  ["megaKing","👑 Гіга-король"],["ghostKing","👻 Привид король"],["bounceKing","🦘 Король стрибає"],["giantWheel","🎡 Велике колесо"],
+  ["miniWheel","🎯 Мале колесо"],["spinWheel","🌀 Колесо крутиться"],["neonBox","💠 Неон рамки"],["redBox","🔴 Червоні рамки"],
+  ["goldBox","✨ Золоті рамки"],["dashed","┄ Пунктир рамки"],["cinema","🎬 Кіносмуги"],["hideBtns","🫣 Прозорі кнопки"],
+  ["bigBtns","🔠 Великі кнопки"],["caps","🔠 ВСІ ВЕЛИКІ"],["lower","🔡 всі малі"],["italic","𝘐 Курсив всюди"],
+  ["wide","↔ Широкий текст"],["blinkBtn","💡 Кнопки блимають"],["sway","🌬 Шапка хитається"],["siren","🚨 Сирена екран"],
+  ["scan","📡 Лазер-сканер"],["bwFade","🎞 Старе кіно"],["velvet","🍷 Оксамитовий фон"],["goldBg","🏆 Золотий фон"],
+  ["cyber","🌃 Кібер-фон"],["shakeKing","📳 Король вібрує"],["blurSec","🌫 Розмиті блоки"],["noBorder","⬜ Без рамок"],
+  ["roundSec","⬭ Округлі блоки"],["sharpSec","▪ Гострі кути"],["goldTxt","💛 Золотий текст"],["pinkTxt","💗 Рожевий текст"],
+  ["cyanTxt","💎 Блакитний текст"],["greenTxt","💚 Зелений текст"],["redTxt","❤ Червоний текст"]
+];
+
+/* --- 25 одноразових подій та приколів для всіх --- */
+const EV25=[
+  ["salute","🎆 Салют"],["coins","🪙 Дощ монет"],["hearts","💖 Дощ сердець"],["skulls","💀 Дощ черепів"],
+  ["crowns","👑 Корона-шторм"],["stars","⭐ Зоряний дощ"],["diamonds","💎 Діамантовий дощ"],["fire","🔥 Вогняний шторм"],
+  ["snow20","❄ Снігопад 15с"],["glitch5","⚡ Збій матриці 5с"],["quake6","🌋 Землетрус 6с"],["flip8","🙃 Перевернути 8с"],
+  ["disco10","🪩 Дискотека 10с"],["fakeBan","🚫 Рофл: Фейк БАН"],["fakeWin","🤑 Рофл: +999М"],["fake404","⚠ Рофл: Помилка 404"],
+  ["bsod4","💻 Рофл: BSOD 4с"],["countdown","⏳ Відлік 5→0"],["blackout","🌑 Блекаут 3с"],["flashP","📸 Спалахи папараці"],
+  ["tornado","🌪 Смайлик торнадо"],["love","💌 Послання любові"],["alert","🚨 Тривога!"],["fanfare","🎺 Фанфари"],["apoc","☄ Кінець світу (рофл)"]
+];
+
+/* --- 20 інструментів керування --- */
+const CTL20=[
+  ["g1k","💰 +1 000 усім"],["g10k","💰 +10 000 усім"],["g1m","💰 +1M усім"],["g100m","💰 +100M усім"],
+  ["dblSel","✖2 баланс вибраному"],["halfSel","➗2 баланс вибраному"],["zeroSel","0️⃣ Обнулити вибраного"],
+  ["allCards10","🎴 Видати карти 1–10"],["allCards15","🌌 Видати ВСІ 1–15"],["rmCards","🗑 Забрати всі карти"],
+  ["luck30","🍀 +30% удачі (10 хв)"],["hard15","💀 Хардкор −15% (10 хв)"],["resetEggs","🥚 Скинути ВСІ пасхалки"],
+  ["resetHv","🕵️ Скинути 5 Веріті"],["cleanRooms","🧹 Видалити ВСІ лобі"],["cleanWd","💸 Очистити заявки виводу"],
+  ["exportJson","📥 Експорт JSON"],["countOnline","📊 Порахувати юзерів"],["showIds","🪪 Показати ID/пристрій"],["clearFx","✨ Прибрати всі ефекти"]
+];
+
+let FX2={};
+function applyFx2(obj){
+  FX2=obj||{};
+  const h=document.documentElement;
+  FX60.forEach(([k])=>h.classList.toggle("mx-"+k,!!FX2[k]));
+  const g=_$("megaFx");
+  if(g)g.querySelectorAll("[data-fx2]").forEach(b=>b.classList.toggle("on",!!FX2[b.dataset.fx2]));
+}
+
+function runEvent(id){
+  if(id==="salute"){for(let i=0;i<6;i++)setTimeout(()=>fx("✨",16),i*350);flash("🎆 САЛЮТ!")}
+  else if(id==="coins")fx("🪙",40);
+  else if(id==="hearts")fx("👑",30);
+  else if(id==="skulls")fx("💀",30);
+  else if(id==="crowns")fx("👑",40);
+  else if(id==="stars")fx("✨",40);
+  else if(id==="diamonds")fx("💎",35);
+  else if(id==="fire")fx("🔥",35);
+  else if(id==="snow20"){document.documentElement.classList.add("fx-snow");setTimeout(()=>document.documentElement.classList.remove("fx-snow"),15000)}
+  else if(id==="glitch5"){document.documentElement.classList.add("mx-quake","mx-thermal");setTimeout(()=>document.documentElement.classList.remove("mx-quake","mx-thermal"),5000)}
+  else if(id==="quake6"){document.documentElement.classList.add("mx-quake");setTimeout(()=>document.documentElement.classList.remove("mx-quake"),6000)}
+  else if(id==="flip8"){document.documentElement.classList.add("fx-flip");setTimeout(()=>document.documentElement.classList.remove("fx-flip"),8000)}
+  else if(id==="disco10"){document.documentElement.classList.add("mx-disco");setTimeout(()=>document.documentElement.classList.remove("mx-disco"),10000)}
+  else if(id==="fakeBan")window.showFsBroad("🚫 ВИ ЗАБАНЕНІ! (жарт 😄)","red",4000);
+  else if(id==="fakeWin")window.showFsBroad("🤑 +999 999 999 ВЕРІТІ! (прикол)","gold",4500);
+  else if(id==="fake404")window.showFsBroad("⚠ ПОМИЛКА 404: ІМПЕРІЮ ВИКРАЛИ","glitch",4000);
+  else if(id==="bsod4")window.showFsBroad(":( На вашому троні сталася проблема. Перезапуск… 100%","bsod",4000);
+  else if(id==="countdown"){let n=5;window.showFsBroad("⏳ "+n,"red",6000);const iv=setInterval(()=>{n--;const t=document.querySelector("#fsBroad .fsb-txt");if(!t||n<0){clearInterval(iv);if(n<0)window.clearFsBroad();return}t.textContent=n===0?"БУМ! 🎉":"⏳ "+n},950)}
+  else if(id==="blackout"){document.body.style.filter="brightness(0)";setTimeout(()=>document.body.style.filter="",3000)}
+  else if(id==="flashP"){for(let i=0;i<6;i++)setTimeout(()=>{document.body.style.filter="brightness(3)";setTimeout(()=>document.body.style.filter="",90)},i*260)}
+  else if(id==="tornado"){fx("😀",55);flash("🌪 ТОРНАДО!")}
+  else if(id==="love")window.showFsBroad("❤ Імператор вас любить!","rainbow",4500);
+  else if(id==="alert")window.showFsBroad("🚨 ТРИВОГА! ВСІМ В ІМПЕРСЬКИЙ САЛОН!","red",4500);
+  else if(id==="fanfare"){flash("🎺 СЛАВА ІМПЕРІЇ!");fx("👑",25)}
+  else if(id==="apoc")window.showFsBroad("☄ АРТЬОМ НАБЛИЖАЄТЬСЯ! ТРИМАЙТЕ КОРОНИ!","glitch",5000);
+}
+
+// Render button grids
+const mFx=_$("megaFx"),mEv=_$("megaEv"),mCtl=_$("megaCtl");
+if(mFx)mFx.innerHTML=FX60.map(([k,l])=>'<button type="button" data-fx2="'+k+'">'+l+'</button>').join("");
+if(mEv)mEv.innerHTML=EV25.map(([k,l])=>'<button type="button" data-ev2="'+k+'">'+l+'</button>').join("");
+if(mCtl)mCtl.innerHTML=CTL20.map(([k,l])=>'<button type="button" data-ctl2="'+k+'">'+l+'</button>').join("");
+
+// Tabs
+const mTabs=_$("megaTabs");
+if(mTabs)mTabs.onclick=e=>{
+  const b=e.target.closest("[data-mtab]");if(!b)return;
+  const t=b.dataset.mtab;
+  mTabs.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
+  mFx.hidden=t!=="fx";mEv.hidden=t!=="ev";mCtl.hidden=t!=="ctl";
+};
+
+// FX clicks
+if(mFx)mFx.onclick=async e=>{
+  const b=e.target.closest("[data-fx2]");if(!b)return;
+  const k=b.dataset.fx2,nxt=!FX2[k];
+  const cp={...FX2};if(nxt)cp[k]=1;else delete cp[k];
+  applyFx2(cp);
+  if(online&&fdb){try{await (nxt?fdb.ref("config/fx2/"+k).set(1):fdb.ref("config/fx2/"+k).remove())}catch(err){}}
+};
+
+// Event clicks
+if(mEv)mEv.onclick=async e=>{
+  const b=e.target.closest("[data-ev2]");if(!b)return;
+  const k=b.dataset.ev2;
+  runEvent(k);
+  if(online&&fdb){try{await fdb.ref("config/ev2").set({k,id:Date.now()})}catch(err){}}
+};
+
+// Control clicks
+if(mCtl)mCtl.onclick=async e=>{
+  const b=e.target.closest("[data-ctl2]");if(!b)return;
+  const k=b.dataset.ctl2,out=_$("aout"),uid=_$("au").value;
+  try{
+    if(k==="clearFx"){applyFx2({});if(online&&fdb)await fdb.ref("config/fx2").remove();out.textContent="✔ Усі 60 ефектів вимкнено"}
+    else if(k==="g1k"||k==="g10k"||k==="g1m"||k==="g100m"){
+      const add=k==="g1k"?1000:k==="g10k"?10000:k==="g1m"?1e6:1e8;
+      if(online&&fdb){const up={};Object.entries(AU).forEach(([i,u])=>up[i+"/balance"]=(u.balance||0)+add);await fdb.ref("users").update(up);await aLoad()}
+      else{await store.update(c=>{c.balance+=add;return c});render()}
+      out.textContent="✔ +"+fmt(add)+" усім!";
+    }else if(k==="dblSel"){await aUpdate(uid,c=>{c.balance=(c.balance||0)*2;return c});out.textContent="✔ ×2 баланс"}
+    else if(k==="halfSel"){await aUpdate(uid,c=>{c.balance=Math.floor((c.balance||0)/2);return c});out.textContent="✔ ÷2 баланс"}
+    else if(k==="zeroSel"){await aUpdate(uid,c=>{c.balance=0;return c});out.textContent="✔ Баланс обнулено"}
+    else if(k==="allCards10"){await aUpdate(uid,c=>{c.cards=c.cards||{};c.cardQty=c.cardQty||{};for(let i=1;i<=10;i++){c.cards["c"+i]=2;c.cardQty["c"+i]=3}return c});out.textContent="✔ Видано карти 1–10 (×3)"}
+    else if(k==="allCards15"){await aUpdate(uid,c=>{c.cards=c.cards||{};c.cardQty=c.cardQty||{};for(let i=1;i<=15;i++){c.cards["c"+i]=2;c.cardQty["c"+i]=1}return c});out.textContent="✔ Видано ВСІ карти 1–15"}
+    else if(k==="rmCards"){await aUpdate(uid,c=>{delete c.cards;delete c.cardQty;delete c.act;return c});out.textContent="✔ Забрано всі карти"}
+    else if(k==="luck30"){await aUpdate(uid,c=>{c.pot=Date.now()+600000;return c});out.textContent="✔ Удача +10% на 10 хв"}
+    else if(k==="hard15"){if(online&&fdb)await fdb.ref("config/golden").set(0);out.textContent="✔ Золота година скинута"}
+    else if(k==="resetEggs"){await aUpdate(uid,c=>{delete c.eggs;return c});out.textContent="✔ Скинуто 10 пасхалок"}
+    else if(k==="resetHv"){await aUpdate(uid,c=>{delete c.hiddenVerityEggs;return c});out.textContent="✔ Скинуто 5 схованих Веріті"}
+    else if(k==="cleanRooms"){if(online&&fdb)await fdb.ref("rooms").remove();out.textContent="✔ Усі лобі видалено"}
+    else if(k==="cleanWd"){if(online&&fdb)await fdb.ref("wd").remove();out.textContent="✔ Заявки на вивід очищено"}
+    else if(k==="exportJson"){const blob=new Blob([JSON.stringify(AU,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="veriti_backup.json";a.click();out.textContent="✔ Бекап завантажено"}
+    else if(k==="countOnline"){out.textContent="📊 Підданих у базі: "+Object.keys(AU).length}
+    else if(k==="showIds"){const u=AU[uid];out.textContent=u?("ID: "+uid+" · Sync: "+(u.syncCode||"—")+" · Пристроїв: "+Object.keys(u.linkedDevices||{}).length):"—"}
+  }catch(err){out.textContent="Помилка: "+err.message}
+};
+
+const rAll=_$("megaResetAll");
+if(rAll)rAll.onclick=async()=>{
+  applyFx2({});
+  window.clearFsBroad();
+  if(online&&fdb){try{await fdb.ref("config").update({fx:null,fx2:null,ev2:null,fsBroadcast:null})}catch(e){}}
+  _$("aout").textContent="♻ Усі приколи та ефір скинуто!";
+};
+
+// Live Firebase listeners for ALL users
+let lastEvId=0;
+function hookCfgListeners(){
+  if(!fdb)return false;
+  fdb.ref("config/fsBroadcast").on("value",s=>{
+    const v=s.val();
+    if(!v){window.clearFsBroad();return}
+    if(v.id&&v.id!==lastFsId){lastFsId=v.id;window.showFsBroad(v.text,v.style,v.dur)}
+  });
+  fdb.ref("config/fx2").on("value",s=>applyFx2(s.val()||{}));
+  fdb.ref("config/ev2").on("value",s=>{
+    const v=s.val();
+    if(v&&v.id&&v.id!==lastEvId&&Date.now()-v.id<15000){lastEvId=v.id;runEvent(v.k)}
+  });
+  return true;
+}
+const _hi=setInterval(()=>{if(hookCfgListeners())clearInterval(_hi)},1500);
 })();
 </script>
 
