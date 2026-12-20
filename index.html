@@ -438,6 +438,86 @@ input::placeholder{color:#ffffff66}select option{background:#1a1030;color:#fff}
 @keyframes rxUp{0%{opacity:0;transform:translate(-50%,20px) scale(.6)}18%{opacity:1;transform:translate(-50%,-10px) scale(1.15)}100%{opacity:0;transform:translate(-50%,-130px) scale(.9)}}
 .sug-banner{padding:8px 12px;margin:8px 0;border-radius:12px;background:linear-gradient(90deg,#f0c35a33,#7a2fb844);border:1px solid var(--gold);font-size:.86rem;text-align:center}
 
+
+/* ===== ОПТИМІЗАЦІЯ ДЛЯ ANDROID + ФІКСИ ТАПІВ + AFK МОДАЛКА ===== */
+#king svg,.hub svg,.cc svg{pointer-events:none}
+#king{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.cc.t7{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;transition:box-shadow .25s,transform .25s}
+.cc.t7.holding{box-shadow:0 0 0 4px #fff3c4,0 0 55px #f0c35a,0 0 90px #7a2fb8!important;transform:scale(1.04)!important}
+.ev{filter:none!important}
+section,.cc,.mp-pl,.lobby-row,.cwrap{contain:layout style}
+.lite .ev{animation:none!important}
+.lite .cc::after{display:none!important}
+.lite .t5,.lite .t6,.lite .t7,.lite .t8,.lite .t9,.lite .t10,.lite .t11{animation:none!important}
+.lite body::before,.lite body::after{display:none!important}
+.lite section,.lite .mbox{box-shadow:0 12px 28px -12px #000!important}
+#club.playing .mx,#club.playing #kback,#club.playing #mpback{display:none!important}
+#afkModal{position:fixed;inset:0;z-index:10200;background:#000d;display:grid;place-items:center;padding:16px}
+#afkModal .mbox{max-width:420px;border-color:#ff6a4d!important;box-shadow:0 0 50px #ff4d4d66!important}
+#afkCnt{font:900 3rem 'Unbounded',sans-serif;color:#ff8a5c;margin:8px 0}
+
+
+/* ===== ДУБЛІКАТИ ×2/×3, КРАФТ, 5 РЕАЛЬНИХ КАЗИНО-ІГОР ===== */
+.cqty{position:absolute;top:8px;right:8px;z-index:5;padding:2px 8px;border-radius:999px;background:linear-gradient(135deg,#fff3c4,#f0c35a);color:#23140a;font:900 .78rem 'Unbounded',sans-serif;box-shadow:0 3px 10px #000a}
+.craft-bar{display:flex;gap:8px;justify-content:center;margin:10px 0}
+.craft-bar button.on{background:linear-gradient(135deg,var(--gold2),var(--gold))!important;color:#23140a!important}
+.craft-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;margin:8px 0;border-radius:14px;background:#00000048;border:1px solid #f0c35a44}
+.craft-row b{color:var(--gold2)}
+.cas-card{margin:16px 0;padding:16px 14px;border-radius:20px;background:linear-gradient(160deg,#1c0e38cc,#0b0518e8);border:1px solid #f0c35a44}
+.cas-res{font:900 1.35rem 'Unbounded',sans-serif;text-align:center;min-height:1.9em;margin:8px 0;color:var(--gold2)}
+.roul-num{display:inline-grid;place-items:center;width:54px;height:54px;border-radius:50%;font:900 1.25rem 'Unbounded',sans-serif;border:3px solid var(--gold);box-shadow:0 0 20px #000a}
+.roul-num.r{background:linear-gradient(145deg,#e3173b,#7a0a1e);color:#fff}
+.roul-num.b{background:linear-gradient(145deg,#2a2e38,#090a0e);color:#fff}
+.roul-num.g{background:linear-gradient(145deg,#2fe08a,#0b6b45);color:#fff}
+.mines-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;max-width:290px;margin:10px auto}
+.mine-cell{aspect-ratio:1;padding:0!important;border-radius:10px!important;font-size:1.25rem;display:grid;place-items:center;background:linear-gradient(155deg,#31185e,#1a0c36)!important;border:1px solid #f0c35a55!important}
+.mine-cell.safe{background:linear-gradient(155deg,#1e8a52,#0b3b24)!important;border-color:#6ff08e!important;box-shadow:0 0 12px #6ff08e66!important}
+.mine-cell.boom{background:linear-gradient(155deg,#c91d35,#5e0a16)!important;border-color:#ff7a7a!important}
+.crash-box{position:relative;max-width:360px;margin:10px auto;padding:18px;border-radius:18px;background:radial-gradient(circle at 50% 80%,#3a1b6e88,#080412);border:1px solid var(--gold3);text-align:center}
+.crash-mul{font:900 2.6rem 'Unbounded',sans-serif;color:var(--gold2);text-shadow:0 0 22px var(--gold)}
+.crash-mul.boom{color:#ff6b6b;text-shadow:0 0 20px #ff3b3b}
+.crash-mul.ok{color:#6ff08e;text-shadow:0 0 20px #6ff08e}
+.bacc-row{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:8px 0;font-size:1.05rem}
+.bacc-hand{padding:8px 14px;border-radius:14px;background:#0b3b2488;border:1px solid #f0c35a55;min-width:120px;text-align:center}
+.hilo-big{display:inline-grid;place-items:center;width:72px;height:98px;border-radius:12px;background:linear-gradient(160deg,#fff,#e6dcc8);color:#111;font:900 1.8rem Georgia,serif;border:2px solid var(--gold);box-shadow:0 10px 22px #000a}
+.hilo-big.rd{color:#c0182b}
+
+
+/* ===== 5 СХОВАНИХ ВЕРІТІ-СМАЙЛИКІВ (візуальні пасхалки: 1/8 балансу) ===== */
+.hv-egg{position:absolute;width:24px;height:24px;padding:0!important;margin:0!important;border:0!important;background:transparent!important;box-shadow:none!important;cursor:pointer;z-index:20;opacity:.34;transition:opacity .25s,transform .25s;display:grid;place-items:center;border-radius:50%!important;touch-action:manipulation}
+.hv-egg svg{width:22px;height:22px;pointer-events:none;display:block}
+.hv-egg:hover,.hv-egg:active{opacity:1;transform:scale(1.25)}
+.hv-egg.found{opacity:.14;filter:grayscale(1)}
+.hv-egg.found:hover{opacity:.28;transform:none}
+#hv1{top:14px;right:14px}
+#hv2{bottom:6px;left:6px;z-index:6}
+#hv3{bottom:10px;right:28px}
+#hv4{top:10px;right:14px}
+#hv5{display:inline-grid;position:relative;vertical-align:middle;margin-left:8px!important;width:20px;height:20px}
+#hv5 svg{width:18px;height:18px}
+
+
+/* ===== СКРЕТЧ-ЛОТЕРЕЯ (ЗОЛОТІ БІЛЕТИ) ===== */
+.lot-wrap{position:relative;max-width:320px;height:164px;margin:10px auto;border-radius:16px;overflow:hidden;border:2px solid var(--gold);box-shadow:0 10px 26px #000b,inset 0 0 24px #0006;background:linear-gradient(155deg,#2a1650,#120a21);user-select:none;-webkit-user-select:none}
+.lot-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:6px;padding:10px;align-items:center;justify-items:center}
+.lot-cell{width:100%;height:100%;display:grid;place-items:center;font-size:2rem;border-radius:12px;background:#ffffff12;border:1px solid #f0c35a44}
+#lotCanvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;z-index:2}
+#lotCanvas.done{pointer-events:none;opacity:0;transition:opacity .4s ease}
+
+
+/* ===== СЕКРЕТНА АНІМАЦІЯ SE138274x ===== */
+#seAnim{position:fixed;inset:0;z-index:10500;background:radial-gradient(ellipse at 50% 50%,#3d192e 0%,#1d0b18 55%,#0c040a 100%);display:grid;place-items:center;opacity:0;transition:opacity .7s ease;cursor:pointer}
+#seAnim.on{opacity:1}
+#seAnim canvas{position:absolute;inset:0;width:100%;height:100%}
+#seClose{position:absolute;top:18px;right:18px;z-index:10;width:44px;height:44px;padding:0!important;border-radius:50%!important;background:#00000055!important;border:1px solid #ffd2a688!important;color:#ffe6c8!important;font-size:1.15rem}
+
+
+/* ===== СИНХРОНІЗАЦІЯ ПРИСТРОЇВ ===== */
+.sync-code-box{margin:10px 0;padding:14px 12px;border-radius:16px;background:linear-gradient(145deg,#2a1650,#110822);border:2px solid var(--gold);text-align:center;box-shadow:0 0 24px #f0c35a33}
+.sync-code{font:900 clamp(1.05rem,4vw,1.35rem) 'Unbounded',monospace;letter-spacing:.08em;color:var(--gold2);word-break:break-all;user-select:all;-webkit-user-select:all}
+.sync-devs{margin:10px 0;text-align:left;font-size:.82rem;opacity:.9}
+.sync-dev{padding:6px 10px;margin:4px 0;border-radius:10px;background:#00000044;border:1px solid #f0c35a33;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+
 </style>
 </head>
 <body>
@@ -513,7 +593,6 @@ input::placeholder{color:#ffffff66}select option{background:#1a1030;color:#fff}
   <div class="row" style="justify-content:center"><button data-g="dm">🃏 Дурень підкидний</button><button data-g="dp">🔄 Дурень перевідний</button><button data-g="tx">♠ Покер Техас</button><button data-g="dr">♣ Покер 5 карт</button><button data-g="bj">🂡 Блекджек</button></div>
   <div class="bot-divider" id="botDiv12" style="margin-top:12px">Нові ігри з ботами (до 12 учасників)</div>
   <div class="row" id="botMultiBtns" style="justify-content:center;gap:6px">
-    <button type="button" data-bg="dice">🎲 Королівські кубики</button>
     <button type="button" data-bg="hilo">📈 Більше-Менше</button>
     <button type="button" data-bg="coin">🪙 Орел і Решка Батл</button>
     <button type="button" data-bg="roul">🎡 Королівська Рулетка</button>
@@ -528,12 +607,28 @@ input::placeholder{color:#ffffff66}select option{background:#1a1030;color:#fff}
   <div id="kerr" style="text-align:center;min-height:1.4em;margin-top:6px" class="lose"></div>
   <div class="row" style="justify-content:center;margin-top:8px"><button class="kx">Закрити</button></div>
 </div>
-<div id="kgame" hidden><div id="kst" style="text-align:center;min-height:2.4em"></div><div id="kbd"></div><div id="kctl" class="row" style="justify-content:center"></div><div class="row" style="justify-content:center"><button id="kback">← До столів</button></div><p style="text-align:center;font-size:.8rem;opacity:.7">Вихід посеред гри = програш ставки</p></div>
+<div id="kgame" hidden><div id="kst" style="text-align:center;min-height:2.4em"></div><div id="kbd"></div><div id="kctl" class="row" style="justify-content:center"></div><div class="row" style="justify-content:center"><button id="kback">← До столів</button></div><p id="kgameHint" style="text-align:center;font-size:.8rem;opacity:.75">Гра триває до фіналу (3 хв без дії = попередження на 10 с)</p></div>
+<div id="afkModal" hidden><div class="mbox"><div style="font-size:3rem">⏳</div><h2 class="gold" style="justify-content:center" id="afkTitle">Ти ще тут?</h2><p id="afkDesc">Ти не відповідав 3 хвилини. Через <b>10 секунд</b> ти автоматично програєш ставку.</p><div id="afkCnt">10</div><button type="button" id="afkStay" class="big" style="font-size:1.05rem;padding:12px 22px">Я тут! Продовжити</button></div></div>
 <div id="kban" hidden><p style="text-align:center">🚫 Тобі заборонено вхід у зал.</p><div class="row" style="justify-content:center"><button class="kx">Закрити</button></div></div>
 </div></div>
-<div id="wd" class="modal" hidden><div class="mbox"><h2 class="gold" style="justify-content:center">💸 Вивід у паперові</h2><p>Баланс: <b id="wdb"></b>. Сума округлюється вниз до сотень, ця частина зникає з рахунку.</p><input id="wda" type="number" step="100" min="100" inputmode="numeric"><div id="wdo" class="info"></div><div class="row" style="justify-content:center"><button id="wdgo">Вивести</button><button class="wx">Закрити</button></div></div></div>
+<div id="wd" class="modal" hidden><div class="mbox"><h2 class="gold" style="justify-content:center">💸 Вивід у паперові</h2><p>Баланс: <b id="wdb"></b> веріті.<br>Курс: <b>1M (1 000 000) = 100 паперових</b>. Вивід лише в сотнях паперових (100, 200, 300…).</p><label for="wda">Скільки паперових вивести</label><input id="wda" type="number" step="100" min="100" placeholder="100" inputmode="numeric"><div id="wdo" class="info"></div><div class="row" style="justify-content:center"><button id="wdgo">Вивести</button><button class="wx">Закрити</button></div></div></div>
 <div id="daily" class="modal" hidden><div class="mbox" style="max-width:660px;width:96vw;max-height:94vh;overflow:auto"><h2 class="gold" style="justify-content:center">Щоденна ласка</h2><p id="dtxt" style="text-align:center"></p><div id="dgrid" class="dgrid"></div><div class="row" style="justify-content:center;margin-top:12px"><button id="dclaim"></button><button class="cx2">Закрити</button></div></div></div>
-<div id="col" class="modal" hidden><div class="mbox" style="max-width:640px;width:96vw;max-height:94vh;overflow:auto"><h2 class="gold" style="justify-content:center">🎴 Колекція</h2><p style="text-align:center">Баланс: <b id="colb"></b> · Зібрано: <b id="colc"></b>/15</p><div id="colg"></div><div class="row" style="justify-content:center"><button class="cx">Закрити</button></div></div></div>
+<div id="col" class="modal" hidden><div class="mbox" style="max-width:640px;width:96vw;max-height:94vh;overflow:auto"><h2 class="gold" style="justify-content:center">🎴 Колекція</h2><p style="text-align:center">Баланс: <b id="colb"></b> · Зібрано: <b id="colc"></b>/15</p><div class="craft-bar"><button type="button" id="tabCol" class="on">🎴 Колекція</button><button type="button" id="tabCraft">⚒ Крафт (3 → 1)</button></div><div id="colg"></div><div id="craftPanel" hidden></div><div class="row" style="justify-content:center"><button class="cx">Закрити</button></div></div></div>
+<div id="syncModal" class="modal" hidden><div class="mbox" style="max-width:520px;width:96vw;max-height:94vh;overflow:auto">
+  <h2 class="gold" style="justify-content:center" id="syncTitle">🔗 Синхронізація пристроїв</h2>
+  <p style="font-size:.9rem;opacity:.9" id="syncDesc">Об'єднай до <b>4 пристроїв</b> в один спільний акаунт. Скопіюй код з цього пристрою і введи на іншому — баланс, карти та прогрес синхронізуються автоматично.</p>
+  <div class="sync-code-box">
+    <div style="font-size:.75rem;color:var(--gold);margin-bottom:4px;letter-spacing:.12em;text-transform:uppercase" id="syncMyLbl">Твій код</div>
+    <div class="sync-code" id="syncMyCode">VERC-000-0-00-000-A</div>
+    <button type="button" id="syncCopy" style="margin-top:10px;padding:7px 16px;font-size:.86rem">📋 Копіювати код</button>
+  </div>
+  <div style="text-align:center;font-size:.86rem;color:var(--gold2);margin-bottom:6px" id="syncCount">Пристроїв: 1 / 4</div>
+  <div class="sync-devs" id="syncDevs"></div>
+  <label for="syncIn" id="syncInLbl">Введи код з іншого пристрою</label>
+  <div class="promo"><input id="syncIn" placeholder="VERC-000-0-00-000-A" autocomplete="off" autocapitalize="characters" spellcheck="false"><button type="button" id="syncLink">Підключити</button></div>
+  <div id="syncMsg" class="info" style="min-height:1.6em;text-align:center"></div>
+  <div class="row" style="justify-content:center;margin-top:10px"><button type="button" class="sx">Закрити</button></div>
+</div></div>
 <button id="admbtn">👑 Адмін</button>
 <div id="prog"></div>
 <canvas id="dust"></canvas><div id="flash"></div>
@@ -555,7 +650,7 @@ input::placeholder{color:#ffffff66}select option{background:#1a1030;color:#fff}
   <div class="info" id="status">Підключаємось до скарбниці…</div>
 </section>
 
-<section id="hero" data-b="hero"><button class="big" id="clubgo">ІМПЕРСЬКИЙ САЛОН</button><button id="wdbtn" style="width:100%;margin-top:14px">💸 Вивести веріті в паперові</button><button id="dlybtn" style="width:100%;margin-top:14px">Daily <span id="dlyck"></span></button><button id="colbtn" style="width:100%;margin-top:14px">🎴 Колекційні карти</button></section>
+<section id="hero" data-b="hero"><button class="big" id="clubgo">ІМПЕРСЬКИЙ САЛОН</button><button id="wdbtn" style="width:100%;margin-top:14px">💸 Вивести веріті в паперові</button><button id="dlybtn" style="width:100%;margin-top:14px">Daily <span id="dlyck"></span></button><button id="colbtn" style="width:100%;margin-top:14px">🎴 Колекційні карти</button><button id="syncBtn" type="button" style="width:100%;margin-top:14px">🔗 Синхронізація пристроїв</button></section>
 <section data-b="wheel">
   <h2>Колесо фортуни</h2>
   <div class="game">
@@ -572,7 +667,7 @@ input::placeholder{color:#ffffff66}select option{background:#1a1030;color:#fff}
         <button data-b="10">10</button><button data-b="50">50</button><button data-b="100">100</button>
         <button data-b="half">½</button><button data-b="all">Ва-банк</button>
       </div>
-      <div class="info" id="wheelInfo">Шанс виграшу: <b id="chance">44%</b> · Виграш: <b>×1.5 – ×3</b><br>Чим більша ставка, тим менший шанс: −2% за кожні 100 веріті.</div>
+      <div class="info" id="wheelInfo">Шанс виграшу: <b id="chance">44%</b> · Виграш: <b>×1.5 – ×3</b><br>Ставка від 100 000 000 веріті: −5% до шансу. Менші ставки шанс не знижують.</div>
       <div class="wacc" id="wacc">
         <button type="button" class="wacc-btn" id="waccBtn"><span id="waccTitle">🎯 Ставка на колір / цифру</span><span class="arr">▼</span></button>
         <div class="wacc-body">
@@ -607,9 +702,66 @@ input::placeholder{color:#ffffff66}select option{background:#1a1030;color:#fff}
   <div class="cups" id="cupsBox"><button type="button" class="cup g2" data-g="cup0">🏆</button><button type="button" class="cup g2" data-g="cup1">🏆</button><button type="button" class="cup g2" data-g="cup2">🏆</button></div>
   <div class="sub" id="sealsTitle">Чотири печаті (25% · ×3.6)</div>
   <div class="seals" id="sealsBox"><button type="button" class="seal g2" data-g="seal0">👑</button><button type="button" class="seal g2" data-g="seal1">💎</button><button type="button" class="seal g2" data-g="seal2">🔥</button><button type="button" class="seal g2" data-g="seal3">⚡</button></div>
-  <div class="sub">Королівські кубики (сума 10+ — ×5)</div>
-  <div class="reels"><span id="d0">⚀</span><span id="d1">⚀</span></div>
-  <div class="row"><button class="g2" data-g="dice">Кинути кубики</button></div>
+  <!-- 5 НОВИХ РЕАЛЬНИХ КАЗИНО-ІГОР (БЕЗ КУБИКІВ! Лише Hi-Lo має ~50/50) -->
+  <div class="cas-card">
+    <div class="sub" style="margin-top:0">🎡 Європейська Рулетка</div>
+    <div class="cas-res" id="roulRes"><span class="roul-num g">0</span></div>
+    <div class="row">
+      <button type="button" class="cas-btn" data-roul="red">Червоне (×1.95)</button>
+      <button type="button" class="cas-btn" data-roul="black">Чорне (×1.95)</button>
+      <button type="button" class="cas-btn" data-roul="dozen">1–12 (×2.8)</button>
+      <button type="button" class="cas-btn" data-roul="zero">0 Зелений (×14)</button>
+    </div>
+  </div>
+  <div class="cas-card">
+    <div class="sub" style="margin-top:0">🂡 Баккара (Гравець / Банкір / Нічия)</div>
+    <div class="bacc-row">
+      <div class="bacc-hand"><div>Гравець</div><b id="baccP">—</b></div>
+      <div class="bacc-hand"><div>Банкір</div><b id="baccB">—</b></div>
+    </div>
+    <div class="row">
+      <button type="button" class="cas-btn" data-bacc="player">Гравець (×1.95)</button>
+      <button type="button" class="cas-btn" data-bacc="banker">Банкір (×1.9)</button>
+      <button type="button" class="cas-btn" data-bacc="tie">Нічия (×8)</button>
+    </div>
+  </div>
+  <div class="cas-card">
+    <div class="sub" style="margin-top:0">💣 Міни 5×5 (5 мін)</div>
+    <div id="minesInfo" style="text-align:center;font-size:.9rem;color:var(--gold2)">Множник: <b>×1.00</b></div>
+    <div class="mines-grid" id="minesGrid"></div>
+    <div class="row">
+      <button type="button" id="minesStart">Старт</button>
+      <button type="button" id="minesCash" disabled>Забрати виграш</button>
+    </div>
+  </div>
+  <div class="cas-card">
+    <div class="sub" style="margin-top:0">🚀 Авіатор / Краш</div>
+    <div class="crash-box"><div class="crash-mul" id="crashMul">1.00×</div><div id="crashSt" style="font-size:.85rem;opacity:.85;margin-top:4px">Готовий до зльоту</div></div>
+    <div class="row">
+      <button type="button" id="crashStart">Запустити</button>
+      <button type="button" id="crashCash" disabled>Забрати!</button>
+    </div>
+  </div>
+  <div class="cas-card">
+    <div class="sub" style="margin-top:0">📈 Більше / Менше (50/50 · єдина гра 50/50)</div>
+    <div style="text-align:center;margin:8px 0"><span class="hilo-big" id="hiloCard">7♠</span></div>
+    <div class="row">
+      <button type="button" class="cas-btn" data-hilo="hi">Більше ▲ (×1.95)</button>
+      <button type="button" class="cas-btn" data-hilo="lo">Менше ▼ (×1.95)</button>
+    </div>
+  </div>
+  <div class="cas-card">
+    <div class="sub" style="margin-top:0">🎟 Скретч-лотерея «Золотий білет»</div>
+    <div style="text-align:center;font-size:.82rem;opacity:.85;margin-bottom:6px">Зітри захисний шар: 3 однакові — виграш (🍋×2.5 · 🍒×3.5 · 🪙×5 · 💎×10 · 👑×25)</div>
+    <div class="lot-wrap" id="lotWrap">
+      <div class="lot-grid" id="lotGrid"><div class="lot-cell">?</div><div class="lot-cell">?</div><div class="lot-cell">?</div><div class="lot-cell">?</div><div class="lot-cell">?</div><div class="lot-cell">?</div></div>
+      <canvas id="lotCanvas" width="320" height="164"></canvas>
+    </div>
+    <div class="row">
+      <button type="button" id="lotBuy">Купити білет</button>
+      <button type="button" id="lotAll" disabled>Стерти все</button>
+    </div>
+  </div>
   <div id="msg2" style="min-height:2.5em;text-align:center;margin-top:12px;font-size:1.2rem"></div>
 </section>
 
@@ -677,29 +829,50 @@ function fingerprint(){
   const n=navigator,s=screen;
   return h53([n.userAgent,n.language,n.platform,n.hardwareConcurrency,n.deviceMemory,s.width,s.height,s.colorDepth,devicePixelRatio,Intl.DateTimeFormat().resolvedOptions().timeZone,cv].join("|"));
 }
-async function getIP(){try{const r=await fetch("https://api.ipify.org?format=json");return (await r.json()).ip}catch(e){return "unknown"}}
+async function getIP(){try{const ac=new AbortController();const t=setTimeout(()=>ac.abort(),2500);const r=await fetch("https://api.ipify.org?format=json",{signal:ac.signal});clearTimeout(t);return (await r.json()).ip}catch(e){return "unknown"}}
 
 /* ---------- сховище: Firebase, а якщо недоступний — localStorage ---------- */
 let fdb=null,online=false,ME=null,uref=null;
 const LS="veriti_";
+const lsGet=id=>{try{return JSON.parse(localStorage.getItem(LS+id)||"null")}catch(e){return null}};
+const lsSet=(id,v)=>{try{localStorage.setItem(LS+id,JSON.stringify(v))}catch(e){}};
+const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,rej)=>setTimeout(()=>rej(new Error("timeout")),ms))]);
 const store={
   async load(id,fresh){
-    if(online){
-      let u=null;
-      await uref.transaction(cur=>{if(cur)return cur;return fresh},(e,c,snap)=>{u=snap&&snap.val()});
-      return u;
+    if(online&&uref){
+      try{
+        let u=null;
+        await withTimeout(new Promise((res,rej)=>{
+          uref.transaction(cur=>{if(cur)return cur;return fresh},(e,c,snap)=>{
+            if(e)return rej(e);
+            u=snap&&snap.val();res();
+          });
+        }),3500);
+        if(u){lsSet(id,u);return u}
+      }catch(e){online=false}
     }
-    let u=JSON.parse(localStorage.getItem(LS+id)||"null");
-    if(!u){u=fresh;localStorage.setItem(LS+id,JSON.stringify(u))}return u;
+    let u=lsGet(id);
+    if(!u){u=fresh;lsSet(id,u)}
+    return u;
   },
   async update(fn){
-    if(online){
-      let out=null;
-      await new Promise(res=>uref.transaction(cur=>cur?fn(cur):cur,(e,c,snap)=>{if(c)out=snap.val();res()}));
-      return out;
+    if(online&&uref){
+      try{
+        let out=null;
+        await withTimeout(new Promise((res,rej)=>{
+          uref.transaction(cur=>cur?fn(cur):cur,(e,c,snap)=>{
+            if(e)return rej(e);
+            if(c)out=snap.val();res();
+          });
+        }),3500);
+        if(out){lsSet(ME.id,out);return out}
+      }catch(e){online=false}
     }
-    const u=fn(JSON.parse(localStorage.getItem(LS+ME.id)));
-    if(u){localStorage.setItem(LS+ME.id,JSON.stringify(u));return u}return null;
+    const base=lsGet(ME.id)||(ME&&ME.data);
+    if(!base)return null;
+    const u=fn(JSON.parse(JSON.stringify(base)));
+    if(u){lsSet(ME.id,u);return u}
+    return null;
   }
 };
 
@@ -730,7 +903,7 @@ let rot=0,spinning=false;
 function rankOf(b){let r=RANKS[0][1];for(const [m,n] of RANKS)if(b>=m)r=n;return r}
 function promoActive(u){return u&&u.promoUntil&&u.promoUntil>Date.now()}
 let GOLD=0,PARTY0=0;
-function chanceFor(bet,u){if(u&&u.god)return 100;let c=44-2*Math.floor(bet/100);c=Math.max(5,c);if(promoActive(u))c+=10;if(GOLD>Date.now())c+=15;c+=cardBonus(u);return Math.min(c,90)}
+function chanceFor(bet,u){if(u&&u.god)return 100;let c=44;if(bet>=100000000)c-=5;if(promoActive(u))c+=10;if(GOLD>Date.now())c+=15;c+=cardBonus(u);return Math.min(c,90)}
 function render(){
   const u=ME.data;countTo(u.balance);$("who").textContent=u.name;$("rank").textContent=rankOf(u.balance);
   const bet=Math.max(0,Math.floor(+$("bet").value||0));$("chance").textContent=chanceFor(bet,u)+"%";
@@ -806,6 +979,8 @@ async function spin(){
 async function applyPromo(){
   const code=$("code").value.trim(),u=ME.data;
   if(!code)return;
+  const _nc=code.toLowerCase().replace(/\s+/g,"").replace(/[её]/g,"e").replace(/х/g,"x").replace(/с/g,"c");
+  if(_nc==="se138274x"){$("code").value="";if(window.playSeAnim)window.playSeAnim();return say("✨","win")}
   if(code.toLowerCase()==="веріті"){$("code").value="";return egg(6)}
   if(/^b[au]g$/i.test(code)){BAGT=Date.now()+10000;bagS=0;return say("Код прийнято. Щось тут не так…","win")}
   if(code.toLowerCase()!==PROMO.toLowerCase())return say("Такого коду немає в архівах імперії.","lose");
@@ -832,13 +1007,14 @@ async function loadLB(){
 
 async function init(){
   const fp=fingerprint(),ip=await getIP();
-  // той самий пристрій + той самий акаунт: id рахується з відбитка
-  const id=fp;
+  window.DEV_ID=fp;window.DEV_IP=ip;
+  let savedUid="";try{savedUid=localStorage.getItem("veriti_sync_uid")||""}catch(e){}
+  const id=savedUid||fp;
   try{
     firebase.initializeApp(CFG);fdb=firebase.database();
     uref=fdb.ref("users/"+id);
-    await Promise.race([fdb.ref(".info/connected").once("value"),new Promise((_,r)=>setTimeout(r,4000))]);
-    online=true;
+    const snap=await withTimeout(fdb.ref(".info/connected").once("value"),3000);
+    online=!!(snap&&snap.val()===true);
   }catch(e){online=false}
   const fresh={name:"Підданий "+id.slice(0,4),balance:START,bonusClaimed:true,createdAt:Date.now(),ip,device:{ua:navigator.userAgent,screen:screen.width+"x"+screen.height,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,lang:navigator.language},spins:0};
   const data=await store.load(id,fresh);
@@ -872,7 +1048,7 @@ function countTo(v){clearInterval(tw);const from=shown,t0=performance.now();
 function flash(t){const f=$("flash");f.textContent=t;f.classList.remove("on");void f.offsetWidth;f.classList.add("on")}
 (function(){const c=$("dust"),x=c.getContext("2d");let W,H,P=[];
   function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener("resize",rs);
-  for(let i=0;i<70;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.4,v:Math.random()*.5+.15,p:Math.random()*6});
+  const _pMax=document.documentElement.classList.contains('lite')?18:34;for(let i=0;i<_pMax;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*2.2+.4,v:Math.random()*.5+.15,p:Math.random()*6});
   let fr=0;(function f(t){if(document.hidden||(document.documentElement.classList.contains("lite")&&(fr++&1))){requestAnimationFrame(f);return}x.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;p.x+=Math.sin(t/1500+p.p)*.3;if(p.y<-5){p.y=H+5;p.x=Math.random()*W}
     x.globalAlpha=.35+.35*Math.sin(t/600+p.p);x.fillStyle="#f0c35a";x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}requestAnimationFrame(f)})(0)})();
 
@@ -1093,14 +1269,23 @@ $("awd").onclick=async e=>{const k=e.target.dataset.w;if(k){await fdb.ref("wd/"+
 /* вивід */
 const bal=()=>ME.data.balance||0;
 async function pay(d){if(d<0&&bal()<-d)return false;const nu=await store.update(c=>{c.balance=(c.balance||0)+d;return c});if(nu)ME.data=nu;render();$("kbal").textContent=bal();return true}
+const WD_RATE=10000; // 1 паперовий = 10 000 (100 паперових = 1 000 000 = 1M)
+const wdMaxPaper=()=>Math.floor(bal()/1000000)*100;
 const wdA=()=>Math.floor((+$("wda").value||0)/100)*100;
-const wdU=()=>$("wdo").textContent="Буде виведено: "+wdA();
-$("wdbtn").onclick=()=>{$("wd").hidden=false;$("wdb").textContent=bal();$("wda").value=Math.floor(bal()/100)*100;wdU()};
+const wdU=()=>{const p=wdA(),cost=p*WD_RATE;$("wdo").textContent="Вивід: "+p+" паперових (−"+(cost/1000000)+"M веріті). Доступно: "+wdMaxPaper()+" паперових."};
+$("wdbtn").onclick=()=>{$("wd").hidden=false;$("wdb").textContent=fmt(bal());const mx=wdMaxPaper();$("wda").value=mx>=100?mx:100;wdU()};
 $("wda").oninput=wdU;
 document.querySelectorAll(".wx").forEach(b=>b.onclick=()=>$("wd").hidden=true);
-$("wdgo").onclick=async()=>{const a=wdA(),b=$("wdgo");if(!online){$("wdo").textContent="Потрібен інтернет";return}
-  if(a<100||a>bal()){$("wdo").textContent="Недостатньо веріті";return}
-  b.disabled=true;try{await fdb.ref("wd").push({id:ME.id,name:ME.data.name,amt:a,ts:Date.now()});await pay(-a);$("wdo").textContent="✔ Заявку на "+a+" відправлено";$("wdb").textContent=bal()}catch(e){$("wdo").textContent="Помилка"}b.disabled=false};
+$("wdgo").onclick=async()=>{const p=wdA(),cost=p*WD_RATE,b=$("wdgo");
+  if(!online){$("wdo").textContent="Потрібен інтернет";return}
+  if(p<100){$("wdo").textContent="Мінімум — 100 паперових (1M веріті)";return}
+  if(cost>bal()){$("wdo").textContent="Недостатньо веріті (потрібно "+(cost/1000000)+"M)";return}
+  b.disabled=true;try{
+    await fdb.ref("wd").push({id:ME.id,name:ME.data.name,amt:p,cost,ts:Date.now()});
+    await pay(-cost);
+    $("wdo").textContent="✔ Заявку на "+p+" паперових (−"+(cost/1000000)+"M) відправлено";
+    $("wdb").textContent=fmt(bal());
+  }catch(e){$("wdo").textContent="Помилка"}b.disabled=false};
 /* зал */
 function kShow(w){["khub","kgame","kban"].forEach(i=>$(i).hidden=i!==w)}
 const kst=t=>$("kst").textContent=t,show=h=>$("kbd").innerHTML=h;
@@ -1213,32 +1398,84 @@ const fmt=n=>n.toLocaleString("uk");
 function cardBonus(u){const a=u&&u.act;let b=a&&u.cards&&u.cards[a]?BON[+a.slice(1)-1]||0:0;if(u&&u.pot>Date.now())b+=10;if(u&&u.luck>0)b+=4;return b}
 function winMul(u){let m=1;if(u.x3>Date.now())m+=2;if(u.act==="c15"&&u.cards&&u.cards.c15)m+=.5;return m}
 const sellVal=(n,f)=>f===1&&CARDS[n-1][3]?Math.floor(CARDS[n-1][3]/2):SELL[n-1];
-function colRender(){const own=ME.data.cards||{},act=ME.data.act;
+const MAX_DUP=3;
+const qtyOf=(u,n)=>{const k="c"+n,c=(u.cards||{})[k];if(!c)return 0;const q=(u.cardQty||{})[k];return Math.max(1,Math.min(MAX_DUP,q||1))};
+function colRender(){const u=ME.data,own=u.cards||{},act=u.act;
   $("colb").textContent=fmt(bal());$("colc").textContent=CARDS.filter((_,i)=>own["c"+(i+1)]).length;
   const on=act&&own[act]?+act.slice(1):0;
-  $("colg").innerHTML='<p style="text-align:center">'+(on?'★ Активна: <b>'+CARDS[on-1][0]+'</b> (+'+BON[on-1]+'% до шансу виграшу)':'Активної карти немає. Обери карту, вона дає бонус до шансу виграшу.')+'</p><div class="cgrid">'+CARDS.map((c,i)=>{const n=i+1,f=own["c"+n];if(n>=11&&n<=14&&!f)return"";const sh=f||n<=7;
-    return '<div class="cwrap"><div class="cc t'+n+(f?"":" lk")+'"><div class="cn">№'+n+'</div><div class="ca">'+(sh?ic(n):(n===15?'<span class="rq">?</span>':"❓"))+'</div><div class="cnm">'+(sh?c[0]:"???")+'</div><div class="cr">'+c[2]+'</div></div><div class="cown">'+(n===11&&f?"«Привид шепоче: потримай палець 2 секунди на картці Імператора (№7)»":n===7&&own.c11&&!own.c14?"Бонус: +"+BON[i]+"% · потримай цю картку 2 с":n===15?"Усі виграші ×1.5":"Бонус: +"+BON[i]+"%")+'</div>'
-    +(f?(on===n?'<b>★ Активна</b>':'<button data-v="'+n+'">Активувати</button>')+sellBtn(n,f):c[3]?'<button data-n="'+n+'">Купити · '+fmt(c[3])+'</button>':'<div class="cown">🔒 Не продається</div>')+'</div>'}).join("")+'</div>'}
-let OT=[];
+  $("colg").innerHTML='<p style="text-align:center">'+(on?'★ Активна: <b>'+CARDS[on-1][0]+'</b> (+'+BON[on-1]+'% до шансу виграшу)':'Активної карти немає. Обери карту, вона дає бонус до шансу виграшу.')+'</p><div class="cgrid">'+CARDS.map((c,i)=>{const n=i+1,f=own["c"+n],q=f?qtyOf(u,n):0;if(n>=11&&n<=14&&!f)return"";const sh=f||n<=7;
+    return '<div class="cwrap"><div class="cc t'+n+(f?"":" lk")+'">'+(q>=2?'<div class="cqty">×'+q+'</div>':'')+'<div class="cn">№'+n+'</div><div class="ca">'+(sh?ic(n):(n===15?'<span class="rq">?</span>':"❓"))+'</div><div class="cnm">'+(sh?c[0]:"???")+'</div><div class="cr">'+c[2]+'</div></div><div class="cown">'+(n===11&&f?"«Привид шепоче: потримай палець на картці Імператора (№7)»":n===7&&own.c11&&!own.c14?"Бонус: +"+BON[i]+"% · потримай цю картку ~2 с":n===15?"Усі виграші ×1.5":"Бонус: +"+BON[i]+"%")+(q>0?' · Є: '+q+'/3':'')+'</div>'
+    +(f?(on===n?'<b>★ Активна</b>':'<button data-v="'+n+'">Активувати</button>')+sellBtn(n,f):'')
+    +(c[3]&&q<MAX_DUP?'<button data-n="'+n+'">Купити · '+fmt(c[3])+'</button>':(!f?'<div class="cown">🔒 Не продається</div>':''))+'</div>'}).join("")+'</div>';
+  craftRender();}
+function craftRender(){const p=$("craftPanel");if(!p||!ME)return;const u=ME.data;
+  const rows=[];
+  for(let n=1;n<=9;n++){
+    const q=qtyOf(u,n),c=CARDS[n-1],nx=CARDS[n];
+    if(q>0||n<=7){
+      rows.push('<div class="craft-row"><div><b>3× №'+n+' '+c[0]+'</b> <span style="opacity:.75">('+q+'/3)</span><div style="font-size:.82rem;opacity:.85">→ 1× №'+(n+1)+' '+nx[0]+' ('+nx[2]+')</div></div>'+
+        '<button type="button" data-craft="'+n+'" '+(q>=3?'':'disabled')+'>⚒ Крафт</button></div>');
+    }
+  }
+  p.innerHTML='<p style="text-align:center;font-size:.9rem;opacity:.9">Збери <b>3 однакові карти</b> (від №1 до №9), щоб скрафтити <b>1 карту на ранг вищу</b>. Після №10 крафт неможливий.</p>'+rows.join("");}
+let OT=[],OCT=[];
 async function secret(){if((ME.data.cards||{}).c11)return;const nu=await store.update(u=>{u.cards={...(u.cards||{}),c11:2};return u});if(nu)ME.data=nu;render();toast("🌌 Ти відкрив ТАЄМНУ карту «Привид Імперії»!");try{navigator.vibrate&&navigator.vibrate(60)}catch(e){}}
-$("colbtn").onclick=async()=>{if(Date.now()<BAGT){if(bagS===0)bagS=1;else if(bagS===2){bagS=0;BAGT=0;bagGlitch();return}}const t=Date.now();OT=OT.length&&t-OT[OT.length-1]<1600?[...OT,t]:[t];
-  if(OT.length>=10){OT=[];await secret()}colRender();$("col").hidden=false};
+window._trackColCycle=async()=>{const t=Date.now();OCT=OCT.length&&t-OCT[OCT.length-1]<3000?[...OCT,t]:[t];if(OCT.length>=6){OCT=[];await secret()}};
+$("colbtn").onclick=async()=>{
+  if(Date.now()<BAGT){if(bagS===0)bagS=1;else if(bagS===2){bagS=0;BAGT=0;bagGlitch();return}}
+  const t=Date.now();OT=OT.length&&t-OT[OT.length-1]<3000?[...OT,t]:[t];
+  if(OT.length>=8){OT=[];await secret()}
+  window._trackColCycle();
+  colRender();$("col").hidden=false;
+};
 document.querySelectorAll(".cx").forEach(b=>b.onclick=()=>$("col").hidden=true);
 $("colg").onclick=async e=>{const d=e.target.dataset;
   if(d.v){const nu=await store.update(u=>{if(u.cards&&u.cards["c"+d.v])u.act="c"+d.v;return u});if(nu)ME.data=nu;render();colRender();return}
   if(d.s){const n=+d.s,k="c"+n,c=CARDS[n-1],v=sellVal(n,(ME.data.cards||{})[k]);if(!confirm("Продати «"+c[0]+"» за "+fmt(v)+"?"))return;
-    const nu=await store.update(u=>{if(!(u.cards&&u.cards[k]))return u;if(n>=11){if(u.secSold)return u;u.secSold=true}else{if(Date.now()-(u.sellAt||0)<864e5)return u;u.sellAt=Date.now()}const m={...u.cards};delete m[k];u.cards=m;if(u.act===k)delete u.act;u.balance=(u.balance||0)+v;return u});
-    if(nu)ME.data=nu;render();colRender();toast(nu&&!(nu.cards&&nu.cards[k])?"💰 Продано за "+fmt(v):"Не вдалося продати");return}
+    const nu=await store.update(u=>{
+      if(!(u.cards&&u.cards[k]))return u;
+      if(n>10){
+        const sm={...(u.secSoldMap||{})};
+        if(sm[k])return u; // тільки ця конкретна секретна карта вже продавалась
+        sm[k]=true;
+        u.secSoldMap=sm;
+      }
+      const q=qtyOf(u,n);
+      const m={...u.cards},qm={...(u.cardQty||{})};
+      if(q>1){qm[k]=q-1}else{delete m[k];delete qm[k];if(u.act===k)delete u.act}
+      u.cards=m;u.cardQty=qm;u.balance=(u.balance||0)+v;return u;
+    });
+    if(nu)ME.data=nu;render();colRender();toast(nu?"💰 Продано за "+fmt(v)+(qtyOf(nu,n)>0?" (лишилось "+qtyOf(nu,n)+"/3)":""):"Цю секретну карту вже не можна продати");return}
   const n=+d.n;if(!n)return;const c=CARDS[n-1];
   if(bal()<c[3]){toast("Недостатньо веріті");return}
   if(!confirm("Купити «"+c[0]+"» за "+fmt(c[3])+"?"))return;
-  const nu=await store.update(u=>{if((u.balance||0)<c[3]||(u.cards&&u.cards["c"+n]))return u;u.balance-=c[3];u.cards={...(u.cards||{}),["c"+n]:1};return u});
-  if(nu)ME.data=nu;render();colRender();toast(nu&&nu.cards&&nu.cards["c"+n]?"🎴 Карта «"+c[0]+"» твоя!":"Не вдалося купити")};
+  const nu=await store.update(u=>{
+    if((u.balance||0)<c[3])return u;
+    const k="c"+n,q=qtyOf(u,n);
+    if(q>=MAX_DUP)return u;
+    u.balance-=c[3];
+    u.cards={...(u.cards||{}),[k]:(u.cards&&u.cards[k])||1};
+    u.cardQty={...(u.cardQty||{}),[k]:q+1};
+    return u;
+  });
+  if(nu)ME.data=nu;render();colRender();toast(nu?"🎴 Куплено «"+c[0]+"» ("+qtyOf(nu,n)+"/3)":"Не вдалося купити")};
 /* випадіння: 7 — 1%, 8 — 0.9%, 9 — 0.5%, 10 — 0.1% за кожну гру; дублікат продається одразу */
-async function rollDrop(){const r=Math.random()*100;let n=0;if(r<.1)n=10;else if(r<.6)n=9;else if(r<1.5)n=8;else if(r<2.5)n=7;if(!n)return;
-  while(spinning||busy2)await sleep(300);const k="c"+n,v=SELL[n-1];let dup=false;
-  const nu=await store.update(u=>{const c={...(u.cards||{})};if(c[k]){dup=true;u.balance=(u.balance||0)+v}else{dup=false;c[k]=2;u.cards=c}return u});
-  if(nu)ME.data=nu;render();toast(dup?"🎴 Випав дублікат «"+CARDS[n-1][0]+"», продано за "+fmt(v):"🎉 ВИПАЛА КАРТА «"+CARDS[n-1][0]+"»!")}
+async function rollDrop(){const r=Math.random()*100;let n=0;
+  // Дуже рідкісне випадіння (Імператор №7 — 0.15%, №8 — 0.08%, №9 — 0.03%, №10 — 0.01%)
+  if(r<.01)n=10;else if(r<.04)n=9;else if(r<.12)n=8;else if(r<.27)n=7;if(!n)return;
+  while(spinning||busy2)await sleep(300);const k="c"+n,v=SELL[n-1];let mode="new",nq=1;
+  const nu=await store.update(u=>{
+    const c={...(u.cards||{})},qm={...(u.cardQty||{})};
+    const q=c[k]?Math.max(1,qm[k]||1):0;
+    if(q>=MAX_DUP){mode="sold";u.balance=(u.balance||0)+v}
+    else if(q>0){mode="dup";nq=q+1;qm[k]=nq;u.cardQty=qm}
+    else{mode="new";nq=1;c[k]=2;qm[k]=1;u.cards=c;u.cardQty=qm}
+    return u;
+  });
+  if(nu)ME.data=nu;render();
+  if(mode==="sold")toast("🎴 Випала 4-та «"+CARDS[n-1][0]+"» (ліміт 3), продано за "+fmt(v));
+  else if(mode==="dup")toast("🎴 Дублікат «"+CARDS[n-1][0]+"»! Тепер ×"+nq+"/3");
+  else toast("🎉 ВИПАЛА РІДКІСНА КАРТА «"+CARDS[n-1][0]+"»!");}
 
 /* ---------- вектори ---------- */
 const IC={1:'<path d="M32 58V18" stroke="url(#gG)" stroke-width="3" stroke-linecap="round"/><g fill="url(#gG)"><ellipse cx="32" cy="11" rx="4.5" ry="8"/><ellipse cx="24" cy="22" rx="4" ry="8" transform="rotate(-35 24 22)"/><ellipse cx="40" cy="22" rx="4" ry="8" transform="rotate(35 40 22)"/><ellipse cx="24" cy="37" rx="4" ry="8" transform="rotate(-35 24 37)"/><ellipse cx="40" cy="37" rx="4" ry="8" transform="rotate(35 40 37)"/></g>',
@@ -1292,23 +1529,40 @@ function drawIc(g,win,x){g.save();g.translate(x,0);g.rotate(Math.PI/2);g.scale(1
   g.restore()}
 drawWheel();
 /* ---------- продаж ---------- */
-function sellBtn(n,f){const u=ME.data;
-  if(n>=11)return u.secSold?'<div class="cown">Секретні карти більше не продаються</div>':'<button data-s="'+n+'">Продати (лише раз) · '+fmt(sellVal(n,f))+'</button>';
-  const w=864e5-(Date.now()-(u.sellAt||0));return w>0?'<div class="cown">Наступний продаж через '+Math.ceil(w/36e5)+' год</div>':'<button data-s="'+n+'">Продати · '+fmt(sellVal(n,f))+'</button>'}
+function sellBtn(n,f){const u=ME.data,k="c"+n;
+  if(n>10){const sm=u.secSoldMap||{};return sm[k]?'<div class="cown">Цю секретну карту вже продано</div>':'<button data-s="'+n+'">Продати (лише раз) · '+fmt(sellVal(n,f))+'</button>'}
+  return '<button data-s="'+n+'">Продати · '+fmt(sellVal(n,f))+'</button>'}
 /* ---------- секретні карти 12, 13, 14 ---------- */
 async function giveSecret(n,msg){const k="c"+n;if((ME.data.cards||{})[k])return;
   const nu=await store.update(u=>{u.cards={...(u.cards||{}),[k]:2};return u});
   if(nu){ME.data=nu;render();toast(msg);try{navigator.vibrate&&navigator.vibrate(60)}catch(e){}}}
-let BT=[];$("king").addEventListener("pointerdown",()=>{const t=Date.now();BT=BT.length&&t-BT[BT.length-1]<700?[...BT,t]:[t];if(BT.length>=50){BT=[];giveSecret(12,"✨ Секретна карта «Зоря Таємниці»!")}});
+let BT=[];$("king").addEventListener("pointerdown",e=>{
+  if(!ME)return;
+  const t=Date.now();BT=BT.length&&t-BT[BT.length-1]<2600?[...BT,t]:[t];
+  const kg=$("king");kg.style.transform="scale(.92)";setTimeout(()=>{if(kg)kg.style.transform=""},90);
+  if(BT.length===25||BT.length===40)toast("👑 "+BT.length+"/50!");
+  if(BT.length>=50){BT=[];giveSecret(12,"✨ Секретна карта «Зоря Таємниці»!")}
+},{passive:true});
 let BAGT=0,bagS=0;
 new MutationObserver(()=>{if($("col").hidden&&bagS===1)bagS=2}).observe($("col"),{attributes:true,attributeFilter:["hidden"]});
 async function bagGlitch(){const o=document.createElement("div");o.id="tv";o.innerHTML='<div class="tvn"></div><div class="tvt">НЕМАЄ СИГНАЛУ</div>';document.body.appendChild(o);document.body.classList.add("bug");
   try{navigator.vibrate&&navigator.vibrate([80,40,80,40,160])}catch(e){}
   await sleep(2600);o.classList.add("off");await sleep(900);o.remove();document.body.classList.remove("bug");
   await giveSecret(13,"Карта «Баг» тепер твоя");colRender();$("col").hidden=false}
-let HT=0;$("colg").addEventListener("pointerdown",e=>{const o=ME.data.cards||{};if(e.target.closest(".t7")&&o.c11&&!o.c14){clearTimeout(HT);HT=setTimeout(async()=>{await giveSecret(14,"Око Безодні відкрилось…");colRender()},2000)}});
-$("colg").addEventListener("contextmenu",e=>e.preventDefault());
-["pointerup","pointerleave","pointercancel"].forEach(t=>$("colg").addEventListener(t,()=>clearTimeout(HT)));
+let HT=0,hEl=null,hX=0,hY=0;
+function startHold7(e,x,y){
+  if(!ME)return;const o=ME.data.cards||{},el=e.target.closest(".t7");
+  if(!el||!o.c11||o.c14)return;
+  cancelHold7();hEl=el;hX=x;hY=y;el.classList.add("holding");
+  HT=setTimeout(async()=>{cancelHold7();await giveSecret(14,"👁 Око Безодні відкрилось…");colRender()},1800);
+}
+function cancelHold7(){clearTimeout(HT);HT=0;if(hEl){hEl.classList.remove("holding");hEl=null}}
+const _cg=$("colg");
+_cg.addEventListener("pointerdown",e=>startHold7(e,e.clientX,e.clientY),{passive:true});
+_cg.addEventListener("touchstart",e=>{if(e.touches[0])startHold7(e,e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+_cg.addEventListener("touchmove",e=>{if(hEl&&e.touches[0]&&(Math.abs(e.touches[0].clientX-hX)>18||Math.abs(e.touches[0].clientY-hY)>18))cancelHold7()},{passive:true});
+_cg.addEventListener("contextmenu",e=>{if(e.target.closest(".t7"))e.preventDefault()});
+["pointerup","pointerleave","pointercancel","touchend","touchcancel"].forEach(ev=>_cg.addEventListener(ev,cancelHold7,{passive:true}));
 /* ---------- Daily ---------- */
 const DD=[["Скромний подарунок","500 веріті"],["Карта «Лицар»","№3"],["Зілля удачі","+10% на 1 год"],["Зілля тріумфу","×3 виграші, 30 хв"],["Ласка корони","+4% на 5 ігор"],["Карта «Принцеса»","№5"],["Веселкова таємниця","?"]];
 const pot=c=>'<svg class="vi" viewBox="0 0 64 64"><path d="M26 8h12v12l12 26a8 8 0 0 1-7 12H21a8 8 0 0 1-7-12l12-26z" fill="'+c+'" opacity=".9" stroke="#fff" stroke-width="2"/><rect x="24" y="5" width="16" height="6" rx="2" fill="url(#gG)"/></svg>';
@@ -1375,7 +1629,7 @@ async function egg(n){
   if(!nu||!cnt){return}
   ME.data=nu;render();loadLB();fx("🥚",12);fx("✨",10);flash("ПАСХАЛКА "+cnt+"/10");
   toast("🥚 Пасхалка "+cnt+"/10! +"+fmt(r)+" веріті (1/10 твого балансу)");try{navigator.vibrate&&navigator.vibrate(60)}catch(e){}}
-function eTaps(el,n,id,gap){if(!el)return;gap=gap||900;let c=0,t=0;el.addEventListener("pointerdown",()=>{const now=Date.now();c=now-t<gap?c+1:1;t=now;if(c>=n){c=0;egg(id)}})}
+function eTaps(el,n,id,gap){if(!el)return;gap=gap||2200;let c=0,t=0;el.addEventListener("pointerdown",()=>{const now=Date.now();c=now-t<gap?c+1:1;t=now;if(c>=n){c=0;egg(id)}})}
 function eHold(el,ms,id){if(!el)return;let h;el.addEventListener("pointerdown",()=>{clearTimeout(h);h=setTimeout(()=>egg(id),ms)});["pointerup","pointerleave","pointercancel"].forEach(t=>el.addEventListener(t,()=>clearTimeout(h)));el.addEventListener("contextmenu",e=>e.preventDefault())}
 eTaps(document.querySelector("h1.gold"),5,1);
 eTaps(document.querySelector(".motto"),7,2);
@@ -1390,7 +1644,7 @@ eTaps($("devinfo"),5,10);
 /* ---------- прогрес прокручування ---------- */
 addEventListener("scroll",()=>{const h=document.documentElement;$("prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+"%"},{passive:true});
 ['gesturestart','gesturechange','gestureend'].forEach(t=>document.addEventListener(t,e=>e.preventDefault()));
-let _lt=0;document.addEventListener('touchend',e=>{const n=Date.now();if(n-_lt<350&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))e.preventDefault();_lt=n},{passive:false});
+/* Rapid mobile taps fixed: rely on native CSS touch-action: manipulation instead of blocking touchend */
 /* ---------- анімовані вектори замість емодзі ---------- */
 (function(){
 const smile='<ellipse class="bl" cx="23" cy="26" rx="3.4" ry="5" fill="#2a1b10"/><ellipse class="bl" cx="41" cy="26" rx="3.4" ry="5" fill="#2a1b10"/><path d="M17 38q15 16 30 0" stroke="#2a1b10" stroke-width="4" fill="none" stroke-linecap="round"/>';
@@ -1483,7 +1737,19 @@ Object.assign(EV,{
 "⚀":["",die(1)],"⚁":["",die(2)],"⚂":["",die(3)],"⚃":["",die(4)],"⚄":["",die(5)],"⚅":["",die(6)]
 });
 const SRC="("+Object.keys(EV).join("|")+")\\uFE0F?",EVT=new RegExp(SRC,"u"),EVS=new RegExp(SRC,"u");
-window.evSvg=k=>{const e=EV[k];return '<svg class="ev '+e[0]+'" viewBox="0 0 64 64" aria-hidden="true">'+e[1]+'</svg>'};
+/* Оптимізація: усі векторні іконки збираються в ОДИН спільний спрайт <symbol>, а на сторінці — 1 об'єкт <use> замість 20+ нод! */
+const _evIds={};let _evIdx=0;
+const _sprite=document.createElementNS("http://www.w3.org/2000/svg","svg");
+_sprite.setAttribute("id","ev-sprite");_sprite.setAttribute("aria-hidden","true");
+_sprite.style.cssText="position:absolute;width:0;height:0;overflow:hidden";
+Object.entries(EV).forEach(([k,e])=>{
+  const sid="ev_"+(++_evIdx);_evIds[k]=sid;
+  const sym=document.createElementNS("http://www.w3.org/2000/svg","symbol");
+  sym.setAttribute("id",sid);sym.setAttribute("viewBox","0 0 64 64");
+  sym.innerHTML=e[1];_sprite.appendChild(sym);
+});
+document.body.prepend(_sprite);
+window.evSvg=k=>{const e=EV[k],sid=_evIds[k];return '<svg class="ev '+e[0]+'" viewBox="0 0 64 64" aria-hidden="true"><use href="#'+sid+'"/></svg>'};
 const tpl=document.createElement("template");
 function evNode(t){
   const s=t.nodeValue;if(!s||!EVT.test(s))return;
@@ -1634,7 +1900,6 @@ const MP_GAMES=[
   {id:"tx",   ic:"♠",  ua:"Покер Техас",           en:"Texas Hold'em",        min:2,max:12, desc:"Комбінації з 5 карт"},
   {id:"dr",   ic:"♣",  ua:"Покер 5 карт",          en:"5-Card Draw Poker",    min:2,max:6,  desc:"Збери найкращу руку"},
   {id:"bj",   ic:"🂡", ua:"Блекджек",              en:"Blackjack",            min:2,max:12, desc:"Ближче до 21"},
-  {id:"dice", ic:"🎲", ua:"Королівські кубики",    en:"Royal Dice",           min:2,max:12, desc:"Найбільша сума бере банк"},
   /* +10 нових мультиплеєрних ігор (до 12 гравців!) */
   {id:"hilo", ic:"📈", ua:"Більше-Менше",          en:"Hi-Lo Cards",          min:2,max:12, desc:"Вгадай наступну карту"},
   {id:"coin", ic:"🪙", ua:"Орел і Решка Батл",     en:"Coin Flip Battle",     min:2,max:12, desc:"Виживають ті, хто вгадав"},
@@ -1658,7 +1923,7 @@ const MP_PHRASES_EN=[
   "One more round!","Unlucky…","I'm going to win!","Hurry up, waiting!","Glory to the Empire!"
 ];
 const gName=g=>window.LANG==="en"?g.en:g.ua;
-const gById=id=>MP_GAMES.find(x=>x.id===id)||MP_GAMES[5];
+const gById=id=>MP_GAMES.find(x=>x.id===id)||MP_GAMES[0];
 const gamesForCap=cap=>MP_GAMES.filter(g=>cap<=2 ? g.min<=2 : g.max>=cap);
 
 const MP=document.createElement("div");MP.id="kmp";MP.hidden=true;
@@ -1718,7 +1983,7 @@ function showCreateForm(){
     if(st<500)return mperr(en?"Minimum stake is 500":"Мінімальна ставка 500");
     if(!(await pay(-st)))return mperr(en?"Insufficient veriti":"Недостатньо веріті");
     const avail=gamesForCap(cap);
-    const defG=avail.find(x=>x.id==="dice")?avail.find(x=>x.id==="dice").id:avail[0].id;
+    const defG=avail[0].id;
     const r=fdb.ref("rooms").push();
     await r.set({name:nm,cap,priv,pw,stake:st,hn:ME.data.name,host:ME.id,st:"w",game:defG,ts:Date.now(),rd:1,pl:{[ME.id]:{n:ME.data.name,a:1,s:0}}});
     enter(r.key,st);
@@ -1967,8 +2232,21 @@ async function drawRoom(v){
   }else if(v.st==="p"){
     h+='<div class="center-zone">'+renderGameControls(v,me)+'</div>';
   }else if(v.st==="d"){
+    const avail=gamesForCap(cap);
     h+='<div class="center-zone"><p class="'+(v.win===ME.id?"win":"lose")+'" style="font-size:1.25rem;margin:4px 0">'+
-      (v.win===ME.id?(en?"🏆 You won!":"🏆 Ти переміг!"):(en?"Winner: ":"Переміг ")+esc(v.pl[v.win]?v.pl[v.win].n:"?"))+'</p></div>';
+      (v.win===ME.id?(en?"🏆 You won!":"🏆 Ти переміг!"):(en?"Winner: ":"Переміг ")+esc(v.pl[v.win]?v.pl[v.win].n:"?"))+'</p>'+
+      '<div style="font-size:.82rem;opacity:.85">'+(en?"Lobby stays open — pick the next game!":"Лобі не закривається — обирайте наступну гру!")+'</div></div>';
+    if(v.sug&&v.sug.g){
+      const sg=gById(v.sug.g);
+      h+='<div class="sug-banner" style="position:relative;z-index:1">💡 <b>'+esc(v.sug.by)+'</b> '+(en?"suggests":"пропонує")+': '+sg.ic+' <b>'+gName(sg)+'</b></div>';
+    }
+    h+='<div class="mp-games" style="position:relative;z-index:1">'+avail.map(g=>{
+      const sel=g.id===gid,sugg=v.sug&&v.sug.g===g.id;
+      return '<div class="mp-gcard'+(sel?" sel":"")+'" data-selg="'+g.id+'">'+(sugg?'<span class="gsug">💡</span>':'')+'<div class="gic">'+g.ic+'</div><div class="gnm">'+gName(g)+'</div><div class="gcap">'+g.min+'–'+g.max+' '+(en?"pl.":"гр.")+'</div></div>';
+    }).join("")+'</div>';
+    h+='<div style="position:relative;z-index:1;text-align:center;margin-top:10px">'+
+      (isHost?(ids.length>=2?'<button type="button" id="mpnext" class="big" style="font-size:1rem;padding:12px 24px">🔄 '+(en?"Next game: ":"Наступна гра: ")+gName(curG)+'</button>':'<span style="opacity:.85">'+(en?"Waiting for at least 2 players…":"Чекаємо щонайменше 2 гравців…")+'</span>'):'<span style="opacity:.85">'+(en?"Suggest a game or wait for host…":"Запропонуй гру або чекай вибору власника…")+'</span>')+
+      '</div>';
   }
   h+='</div>';
 
@@ -1980,12 +2258,16 @@ async function drawRoom(v){
     '</div>';
 
   el.innerHTML=h;
+  if(window.setSalonPlaying){
+    window.setSalonPlaying(v.st==="p",async()=>{await mpLeave();lobbyView()});
+  }
+  if(v.st==="p"||v.st==="w"){paid=false;lsnd=false}
   if(v.st==="p")resolveMP(v);
   if(v.st==="d"){
     if(v.win===ME.id&&!paid){
       paid=true;
       const t=await fdb.ref("rooms/"+R+"/paid").transaction(c=>c?undefined:1);
-      if(t.committed){await pay(pay95);bigWin((en?"Won +":"Виграш +")+pay95+" "+(en?"veriti":"веріті"));const k=R;setTimeout(()=>fdb.ref("rooms/"+k).remove(),30000)}
+      if(t.committed){await pay(pay95);bigWin((en?"Won +":"Виграш +")+pay95+" "+(en?"veriti":"веріті"))}
     }else if(v.win!==ME.id&&!lsnd){lsnd=true;play("lose")}
   }
 }
@@ -2002,10 +2284,17 @@ getEl("mpr").onclick=async e=>{
   const b=e.target.closest("button");if(!b)return;
   if(b.dataset.rx){await sendFeed("rx",b.dataset.rx);return}
   if(b.dataset.ph!==undefined){const ph=(window.LANG==="en"?MP_PHRASES_EN:MP_PHRASES_UA)[+b.dataset.ph];if(ph)await sendFeed("ph",ph);return}
-  if(b.id==="mpgo"){
+  if(b.id==="mpgo"||b.id==="mpnext"){
+    const isNext=b.id==="mpnext";
     await fdb.ref("rooms/"+R).transaction(c=>{
-      if(!c||c.st!=="w"||Object.keys(c.pl||{}).length<2)return;
-      c.st="p";c.rt=Date.now();c.ts=Date.now();c.meta=makeMeta(c.game||"dice");return c;
+      if(!c||Object.keys(c.pl||{}).length<2)return;
+      if(isNext&&c.st!=="d")return;
+      if(!isNext&&c.st!=="w")return;
+      c.st="p";c.rd=1;c.win=null;c.paid=null;c.sug=null;
+      c.rt=Date.now();c.ts=Date.now();
+      c.meta=makeMeta(c.game||"hilo");
+      Object.keys(c.pl).forEach(i=>{c.pl[i].a=1;c.pl[i].r=null});
+      return c;
     });
     return;
   }
@@ -2029,7 +2318,7 @@ getEl("mpr").onclick=async e=>{
 })();
 
 /* --- ОПТИМІЗАЦІЯ: якщо пристрій слабкий або FPS низький — вмикається полегшений режим; ліміт частинок --- */
-(()=>{const h=document.documentElement,n=navigator;if((n.hardwareConcurrency&&n.hardwareConcurrency<=4)||(n.deviceMemory&&n.deviceMemory<=4))h.classList.add("lite");
+(()=>{const h=document.documentElement,n=navigator;if(/Android/i.test(n.userAgent)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4)||(n.deviceMemory&&n.deviceMemory<=4))h.classList.add("lite");
  setTimeout(()=>{let f=0;const t0=performance.now();(function c(t){f++;if(t-t0<2500)requestAnimationFrame(c);else if(f/((t-t0)/1000)<42)h.classList.add("lite")})(t0)},7500)})();
 </script>
 
@@ -2154,7 +2443,6 @@ const _$=id=>document.getElementById(id);
 const escH2=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const BOT_NAMES=["Лицар","Барон","Граф","Герцог","Маг","Дракон","Привид","Фенікс","Титан","Вартовий","Алхімік"];
 const GAME_META={
-  dice:{ic:"🎲",ua:"Королівські кубики",en:"Royal Dice",max:12},
   hilo:{ic:"📈",ua:"Більше-Менше",en:"Hi-Lo Cards",max:12},
   coin:{ic:"🪙",ua:"Орел і Решка Батл",en:"Coin Flip Battle",max:12},
   roul:{ic:"🎡",ua:"Королівська Рулетка",en:"Imperial Roulette",max:12},
@@ -2347,6 +2635,741 @@ if(bmBox)bmBox.onclick=async e=>{
   if(!(await pay(-st))){er.textContent=window.LANG==="en"?"Insufficient veriti":"Недостатньо веріті";return}
   kShow("kgame");
   startBotMulti(b.dataset.bg,st);
+};
+})();
+</script>
+
+
+<script>
+(()=>{
+const _$=id=>document.getElementById(id);
+let afkIdle=null,afkCd=null,afkLeft=10,salonPlaying=false;
+window._onAfkForfeit=null;
+
+function clearAfkTimers(){
+  clearTimeout(afkIdle);clearInterval(afkCd);
+  afkIdle=null;afkCd=null;afkLeft=10;
+  const m=_$("afkModal");if(m)m.hidden=true;
+}
+function resetAfk(){
+  clearAfkTimers();
+  if(!salonPlaying)return;
+  afkIdle=setTimeout(()=>{
+    if(!salonPlaying)return;
+    const m=_$("afkModal");if(!m)return;
+    afkLeft=10;
+    const isEn=window.LANG==="en";
+    _$("afkTitle").textContent=isEn?"Are you still here?":"Ти ще тут?";
+    _$("afkDesc").textContent=isEn?"No activity for 3 minutes. In 10 seconds you will forfeit your stake.":"Ти не відповідав 3 хвилини. Через 10 секунд ти автоматично програєш ставку.";
+    _$("afkStay").textContent=isEn?"I'm here! Continue":"Я тут! Продовжити";
+    _$("afkCnt").textContent=String(afkLeft);
+    m.hidden=false;
+    afkCd=setInterval(async()=>{
+      afkLeft--;
+      _$("afkCnt").textContent=String(Math.max(0,afkLeft));
+      if(afkLeft<=0){
+        clearAfkTimers();
+        if(typeof window._onAfkForfeit==="function"){await window._onAfkForfeit()}
+        else{
+          window.setSalonPlaying(false);
+          if(typeof kLeave==="function")kLeave();
+          if(typeof kShow==="function")kShow("khub");
+          toast(isEn?"Forfeit due to inactivity":"Програш через неактивність (3 хв)");
+        }
+      }
+    },1000);
+  },180000); // 3 хвилини
+}
+window.setSalonPlaying=function(active,onForfeit){
+  salonPlaying=!!active;
+  window._onAfkForfeit=onForfeit||null;
+  const club=_$("club");
+  if(club)club.classList.toggle("playing",salonPlaying);
+  if(salonPlaying)resetAfk();
+  else clearAfkTimers();
+};
+
+const stay=_$("afkStay");if(stay)stay.onclick=resetAfk;
+const club=_$("club");
+if(club){
+  ["pointerdown","keydown","input"].forEach(ev=>club.addEventListener(ev,()=>{if(salonPlaying&&_$("afkModal").hidden)resetAfk()},{passive:true}));
+}
+
+// Автоматично відстежуємо активну гру у #kst (соло карти / 12-бот режим)
+const kstEl=_$("kst");
+if(kstEl){
+  const checkEnd=()=>{
+    const t=(kstEl.textContent||"").trim();
+    const ended=/виграв|переміг|дурень|програв|нічия|вибув|перебір|скинув|you won|winner|eliminated|draw|bust|lost/i.test(t);
+    const hasCtl=_$("kctl")&&_$("kctl").children.length>0;
+    if(ended&&!hasCtl)window.setSalonPlaying(false);
+  };
+  new MutationObserver(checkEnd).observe(kstEl,{childList:true,characterData:true,subtree:true});
+}
+
+// При запуску будь-якої гри з #khub або #botMultiBtns вмикаємо блокування виходу + AFK-таймер
+document.addEventListener("click",e=>{
+  if(e.target.closest('#khub [data-g]')||e.target.closest('#botMultiBtns [data-bg]')){
+    setTimeout(()=>{if(!_$("kgame").hidden)window.setSalonPlaying(true)},120);
+  }
+},true);
+
+// При закритті сторінки — програш у поточному мультиплеєрному лобі
+window.addEventListener("beforeunload",()=>{
+  if(salonPlaying&&typeof window._onAfkForfeit==="function"){try{window._onAfkForfeit()}catch(e){}}
+});
+})();
+</script>
+
+
+<script>
+(()=>{
+const _$=id=>document.getElementById(id);
+
+/* --- Вкладка Крафт у Колекції (3 однакові -> 1 вища, до №10 включно) --- */
+const tCol=_$("tabCol"),tCraft=_$("tabCraft"),colg=_$("colg"),cp=_$("craftPanel");
+if(tCol&&tCraft&&colg&&cp){
+  tCol.onclick=()=>{tCol.classList.add("on");tCraft.classList.remove("on");colg.hidden=false;cp.hidden=true;colRender()};
+  tCraft.onclick=()=>{tCraft.classList.add("on");tCol.classList.remove("on");colg.hidden=true;cp.hidden=false;if(typeof craftRender==="function")craftRender()};
+  cp.onclick=async e=>{
+    const b=e.target.closest("[data-craft]");if(!b)return;
+    const n=+b.dataset.craft;if(n<1||n>=10)return;
+    const k="c"+n,nk="c"+(n+1);
+    const nu=await store.update(u=>{
+      const q=qtyOf(u,n),nq=qtyOf(u,n+1);
+      if(q<3||nq>=MAX_DUP)return u;
+      const m={...(u.cards||{})},qm={...(u.cardQty||{})};
+      if(q===3){delete m[k];delete qm[k];if(u.act===k)delete u.act}else{qm[k]=q-3}
+      m[nk]=m[nk]||2;qm[nk]=nq+1;
+      u.cards=m;u.cardQty=qm;
+      return u;
+    });
+    if(nu){ME.data=nu;render();colRender();toast("⚒ Скрафчено: 1× «"+CARDS[n][0]+"»!")}
+  };
+}
+
+/* --- Спільна перевірка ставки в Ігрових залах --- */
+function getHBet(){
+  if(!ME)return 0;
+  const u=ME.data,b=Math.floor(+_$("bet2").value||0);
+  if(u.banned){g2msg("Тебе вигнано з імперії.","lose");return 0}
+  if(b<10){g2msg("Мінімальна ставка — 10 веріті.","lose");return 0}
+  if(b>u.balance){g2msg("Недостатньо веріті.","lose");return 0}
+  return b;
+}
+async function applyDelta(delta){
+  const nu=await store.update(c=>{if(c.balance+delta<0)return;c.balance+=delta;c.spins=(c.spins||0)+1;if(c.luck>0)c.luck--;return c});
+  if(nu){ME.data=nu;render();loadLB();if(typeof rollDrop==="function")rollDrop()}
+  return nu;
+}
+
+/* --- 1. Європейська Рулетка (0–36, зеро зелене, червоне/чорне ×1.95, 1–12 ×2.8, 0 ×14) --- */
+const REDS=new Set([1,3,5,7,9,12,14,16,18,19,21,23,25,27,30,32,34,36]);
+let roulBusy=false;
+document.querySelectorAll("[data-roul]").forEach(btn=>btn.onclick=async()=>{
+  if(roulBusy)return;const bet=getHBet();if(!bet)return;
+  roulBusy=true;const type=btn.dataset.roul;
+  const resEl=_$("roulRes");
+  for(let i=0;i<10;i++){
+    const n=Math.floor(Math.random()*37),cl=n===0?"g":REDS.has(n)?"r":"b";
+    resEl.innerHTML='<span class="roul-num '+cl+'">'+n+'</span>';await sleep(75);
+  }
+  const n=Math.floor(Math.random()*37),isR=REDS.has(n),isB=n!==0&&!isR,cl=n===0?"g":isR?"r":"b";
+  resEl.innerHTML='<span class="roul-num '+cl+'">'+n+'</span>';
+  let mult=0;
+  if(type==="red"&&isR)mult=1.95;
+  else if(type==="black"&&isB)mult=1.95;
+  else if(type==="dozen"&&n>=1&&n<=12)mult=2.8;
+  else if(type==="zero"&&n===0)mult=14;
+  const win=mult>0,delta=win?Math.round(bet*mult)-bet:-bet;
+  await applyDelta(delta);
+  g2msg(win?("🎡 Рулетка: "+n+"! +"+Math.round(bet*mult)+" веріті (×"+mult+")"):("🎡 Рулетка: "+n+". −"+bet+" веріті"),win?"win":"lose");
+  if(win)fx("😀",12);
+  roulBusy=false;
+});
+
+/* --- 2. Баккара (справжні правила суми mod 10) --- */
+const drawBCard=()=>{const r=1+Math.floor(Math.random()*13);return r>=10?0:r};
+let baccBusy=false;
+document.querySelectorAll("[data-bacc]").forEach(btn=>btn.onclick=async()=>{
+  if(baccBusy)return;const bet=getHBet();if(!bet)return;
+  baccBusy=true;const pickT=btn.dataset.bacc;
+  const p=[drawBCard(),drawBCard()],bk=[drawBCard(),drawBCard()];
+  let pv=(p[0]+p[1])%10,bv=(bk[0]+bk[1])%10;
+  if(pv<8&&bv<8){
+    if(pv<=5){p.push(drawBCard());pv=(pv+p[2])%10}
+    if(bv<=5){bk.push(drawBCard());bv=(bv+bk[2])%10}
+  }
+  _$("baccP").textContent=p.join(" + ")+" = "+pv;
+  _$("baccB").textContent=bk.join(" + ")+" = "+bv;
+  const out=pv>bv?"player":bv>pv?"banker":"tie";
+  let mult=0;
+  if(pickT===out)mult=out==="player"?1.95:out==="banker"?1.9:8;
+  const win=mult>0,delta=win?Math.round(bet*mult)-bet:-bet;
+  await applyDelta(delta);
+  g2msg(win?("🂡 Баккара: "+out.toUpperCase()+"! +"+Math.round(bet*mult)+" веріті"):("🂡 Баккара: "+pv+" vs "+bv+". −"+bet+" веріті"),win?"win":"lose");
+  if(win)fx("👑",10);
+  baccBusy=false;
+});
+
+/* --- 3. Міни 5×5 (5 мін, кешаут у будь-який момент) --- */
+let mActive=false,mBet=0,mBombs=new Set(),mOpened=0,mMul=1;
+const mGrid=_$("minesGrid"),mStart=_$("minesStart"),mCash=_$("minesCash"),mInfo=_$("minesInfo");
+function drawMinesInit(){if(!mGrid)return;mGrid.innerHTML=Array.from({length:25},(_,i)=>'<button type="button" class="mine-cell" data-mc="'+i+'">?</button>').join("")}
+drawMinesInit();
+const calcMineMul=k=>{let p=1;for(let i=0;i<k;i++)p*=(25-i)/(20-i);return Math.max(1.15,+(p*0.94).toFixed(2))};
+if(mStart)mStart.onclick=async()=>{
+  if(mActive)return;const bet=getHBet();if(!bet)return;
+  const ok=await applyDelta(-bet);if(!ok)return;
+  mActive=true;mBet=bet;mOpened=0;mMul=1;mBombs=new Set();
+  while(mBombs.size<5)mBombs.add(Math.floor(Math.random()*25));
+  mStart.disabled=true;mCash.disabled=true;
+  mInfo.innerHTML='Множник: <b>×1.00</b> · Відкривай клітинки!';
+  drawMinesInit();
+};
+if(mGrid)mGrid.onclick=async e=>{
+  if(!mActive)return;const cell=e.target.closest("[data-mc]");if(!cell||cell.disabled)return;
+  const i=+cell.dataset.mc;cell.disabled=true;
+  if(mBombs.has(i)){
+    mActive=false;mStart.disabled=false;mCash.disabled=true;
+    mGrid.querySelectorAll(".mine-cell").forEach((el,idx)=>{el.disabled=true;if(mBombs.has(idx)){el.classList.add("boom");el.textContent="💣"}});
+    mInfo.innerHTML='<span class="lose">БУМ! Ставка згоріла.</span>';
+    g2msg("💣 Натрапив на міну! −"+mBet+" веріті","lose");
+  }else{
+    cell.classList.add("safe");cell.textContent="💎";mOpened++;mMul=calcMineMul(mOpened);
+    mCash.disabled=false;
+    mInfo.innerHTML='Множник: <b>×'+mMul.toFixed(2)+'</b> ('+Math.round(mBet*mMul)+' веріті)';
+  }
+};
+if(mCash)mCash.onclick=async()=>{
+  if(!mActive||mOpened===0)return;
+  mActive=false;mStart.disabled=false;mCash.disabled=true;
+  const payout=Math.round(mBet*mMul);
+  await applyDelta(payout);
+  mGrid.querySelectorAll(".mine-cell").forEach((el,idx)=>{el.disabled=true;if(mBombs.has(idx)){el.textContent="💣"}});
+  mInfo.innerHTML='<span class="win">Забрано ×'+mMul.toFixed(2)+'!</span>';
+  g2msg("💎 Міни: забрав "+payout+" веріті (×"+mMul.toFixed(2)+")!","win");
+  fx("💎",12);
+};
+
+/* --- 4. Авіатор / Краш (реальний множник, встигни забрати!) --- */
+let cActive=false,cBet=0,cCur=1,cPoint=1,cIv=null;
+const cStart=_$("crashStart"),cCash=_$("crashCash"),cMul=_$("crashMul"),cSt=_$("crashSt");
+if(cStart)cStart.onclick=async()=>{
+  if(cActive)return;const bet=getHBet();if(!bet)return;
+  const ok=await applyDelta(-bet);if(!ok)return;
+  cActive=true;cBet=bet;cCur=1.00;
+  // реалістичний краш-розподіл (з перевагою закладу ~4%)
+  const r=Math.random();cPoint=r<.06?1.00:Math.max(1.05,+(0.96/(1-r)).toFixed(2));
+  if(cPoint>50)cPoint=50;
+  cStart.disabled=true;cCash.disabled=false;
+  cMul.className="crash-mul";cSt.textContent="Політ… встигни забрати!";
+  clearInterval(cIv);
+  cIv=setInterval(()=>{
+    cCur=+(cCur+0.04+(cCur-1)*0.028).toFixed(2);
+    if(cCur>=cPoint){
+      clearInterval(cIv);cActive=false;cStart.disabled=false;cCash.disabled=true;
+      cMul.textContent=cPoint.toFixed(2)+"×";cMul.className="crash-mul boom";
+      cSt.textContent="КРАШ!";g2msg("🚀 Краш на "+cPoint.toFixed(2)+"×! −"+cBet+" веріті","lose");
+    }else{
+      cMul.textContent=cCur.toFixed(2)+"×";
+    }
+  },85);
+};
+if(cCash)cCash.onclick=async()=>{
+  if(!cActive)return;clearInterval(cIv);cActive=false;
+  cStart.disabled=false;cCash.disabled=true;
+  const payout=Math.round(cBet*cCur);
+  await applyDelta(payout);
+  cMul.className="crash-mul ok";cSt.textContent="Забрано на "+cCur.toFixed(2)+"×!";
+  g2msg("🚀 Авіатор: забрав "+payout+" веріті (×"+cCur.toFixed(2)+")!","win");
+  fx("👑",12);
+};
+
+/* --- 5. Більше / Менше (Hi-Lo — ЄДИНА гра 50/50, НЕ кубики!) --- */
+const HSUITS=["♠","♥","♦","♣"],HRANK=["2","3","4","5","6","7","8","9","10","J","Q","K","A"];
+let hiloCur=6,hiloBusy=false;
+const drawHilo=(idx)=>{const s=HSUITS[Math.floor(Math.random()*4)],el=_$("hiloCard");if(el){el.textContent=HRANK[idx]+s;el.className="hilo-big"+(s==="♥"||s==="♦"?" rd":"")}};
+drawHilo(hiloCur);
+document.querySelectorAll("[data-hilo]").forEach(btn=>btn.onclick=async()=>{
+  if(hiloBusy)return;const bet=getHBet();if(!bet)return;
+  hiloBusy=true;const dir=btn.dataset.hilo;
+  const win=Math.random()<0.5; // єдина чесна 50/50 гра
+  let next=Math.floor(Math.random()*13);
+  if(dir==="hi"){
+    if(win){next=hiloCur<12?hiloCur+1+Math.floor(Math.random()*(12-hiloCur)):12}
+    else{next=hiloCur>0?Math.floor(Math.random()*hiloCur):0}
+  }else{
+    if(win){next=hiloCur>0?Math.floor(Math.random()*hiloCur):0}
+    else{next=hiloCur<12?hiloCur+1+Math.floor(Math.random()*(12-hiloCur)):12}
+  }
+  const prev=hiloCur;hiloCur=next;drawHilo(next);
+  const delta=win?Math.round(bet*1.95)-bet:-bet;
+  await applyDelta(delta);
+  g2msg(win?("📈 Вгадав ("+HRANK[prev]+" → "+HRANK[next]+")! +"+Math.round(bet*1.95)+" веріті"):("📉 Не вгадав ("+HRANK[prev]+" → "+HRANK[next]+"). −"+bet+" веріті"),win?"win":"lose");
+  if(win)fx("😀",10);
+  hiloBusy=false;
+});
+})();
+</script>
+
+
+<script>
+(()=>{
+const _$=id=>document.getElementById(id);
+const makeSmiley=()=>{
+  return '<svg viewBox="0 0 64 64" aria-hidden="true">'+
+    '<circle cx="32" cy="34" r="24" fill="url(#gFace)" stroke="#7a4d0e" stroke-width="2.5"/>'+
+    '<ellipse cx="23" cy="30" rx="3.2" ry="4.5" fill="#2a1b10"/>'+
+    '<ellipse cx="41" cy="30" rx="3.2" ry="4.5" fill="#2a1b10"/>'+
+    '<path d="M19 41q13 13 26 0" stroke="#2a1b10" stroke-width="3.5" fill="none" stroke-linecap="round"/>'+
+    '<path d="M19 16l-2-10 9 5 6-8 6 8 9-5-2 10z" fill="url(#gG)" stroke="#7a4d0e" stroke-width="1.5"/>'+
+    '</svg>';
+};
+
+async function claimHiddenVerity(n,btn){
+  if(!ME)return;
+  const k="hv"+n;
+  const hv=ME.data.hiddenVerityEggs||{};
+  if(hv[k]){
+    toast(window.LANG==="en"?"You already found this hidden Verity!":"Цього схованого Веріті ти вже знаходив.");
+    return;
+  }
+  let reward=0,cnt=0;
+  const nu=await store.update(c=>{
+    c.hiddenVerityEggs=c.hiddenVerityEggs||{};
+    if(c.hiddenVerityEggs[k])return;
+    reward=Math.max(1,Math.floor((c.balance||0)/8));
+    c.balance=(c.balance||0)+reward;
+    c.hiddenVerityEggs[k]=Date.now();
+    cnt=Object.keys(c.hiddenVerityEggs).length;
+    return c;
+  });
+  if(!nu||!cnt)return;
+  ME.data=nu;
+  if(btn)btn.classList.add("found");
+  render();loadLB();
+  fx("😀",14);fx("👑",8);
+  flash("ВЕРІТІ "+cnt+"/5!");
+  toast((window.LANG==="en"?"🕵️ Found hidden Verity ":"🕵️ Знайдено схованого Веріті ")+cnt+"/5! +"+fmt(reward)+" "+(window.LANG==="en"?"veriti (1/8 balance)":"веріті (1/8 балансу)"));
+  try{navigator.vibrate&&navigator.vibrate(50)}catch(e){}
+}
+
+function placeHidden(parent,id,n){
+  if(!parent||_$(id))return;
+  const b=document.createElement("button");
+  b.type="button";b.id=id;b.className="hv-egg";
+  b.setAttribute("aria-label","Hidden Verity");
+  b.innerHTML=makeSmiley();
+  b.onclick=e=>{e.stopPropagation();claimHiddenVerity(n,b)};
+  parent.appendChild(b);
+}
+
+// 5 абсолютно різних місць на сайті:
+placeHidden(document.querySelector("header"),"hv1",1);               // 1. Правий верхній кут шапки
+placeHidden(document.querySelector(".wheelbox"),"hv2",2);            // 2. Край біля колеса фортуни
+placeHidden(document.querySelector('[data-b="rules"]'),"hv3",3);     // 3. Внизу секції правил
+placeHidden(document.querySelector('[data-b="lb"]'),"hv4",4);        // 4. Кут секції рейтингу
+placeHidden(_$("devinfo"),"hv5",5);                                 // 5. Футер біля ID пристрою
+
+// Позначити вже знайдених при завантаженні
+const syncFound=setInterval(()=>{
+  if(!ME)return;
+  const hv=ME.data.hiddenVerityEggs||{};
+  for(let i=1;i<=5;i++){
+    const b=_$("hv"+i);
+    if(b&&hv["hv"+i])b.classList.add("found");
+  }
+},1500);
+})();
+</script>
+
+
+<script>
+(()=>{
+const _$=id=>document.getElementById(id);
+const cv=_$("lotCanvas"),grid=_$("lotGrid"),btnBuy=_$("lotBuy"),btnAll=_$("lotAll");
+if(!cv||!grid||!btnBuy||!btnAll)return;
+const ctx=cv.getContext("2d");
+const LSYM=[["🍋",2.5,38],["🍒",3.5,28],["🪙",5,18],["💎",10,11],["👑",25,5]];
+const ALLS=["🍋","🍒","🪙","💎","👑","✨"];
+let active=false,bet=0,winMult=0,winSym="",drawing=false,scratched=0;
+
+function paintFoil(){
+  cv.classList.remove("done");
+  ctx.globalCompositeOperation="source-over";
+  const gr=ctx.createLinearGradient(0,0,cv.width,cv.height);
+  gr.addColorStop(0,"#9a6b1c");gr.addColorStop(.3,"#ffe38e");gr.addColorStop(.55,"#c8921c");gr.addColorStop(.8,"#fff3c4");gr.addColorStop(1,"#7a4d0e");
+  ctx.fillStyle=gr;ctx.fillRect(0,0,cv.width,cv.height);
+  ctx.fillStyle="#2a170088";ctx.font="900 18px 'Unbounded',sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";
+  ctx.fillText("ЗІТРИ ТУТ",cv.width/2,cv.height/2);
+}
+paintFoil();
+
+function makeTicket(isWin){
+  const out=[];
+  if(isWin){
+    let t=Math.random()*LSYM.reduce((a,x)=>a+x[2],0),ch=LSYM[0];
+    for(const x of LSYM){if((t-=x[2])<0){ch=x;break}}
+    winSym=ch[0];winMult=ch[1];
+    out.push(winSym,winSym,winSym);
+    const others=ALLS.filter(s=>s!==winSym);
+    while(out.length<6)out.push(others[Math.floor(Math.random()*others.length)]);
+  }else{
+    winSym="";winMult=0;
+    const cnt={};
+    while(out.length<6){
+      const s=ALLS[Math.floor(Math.random()*ALLS.length)];
+      if((cnt[s]||0)<2){out.push(s);cnt[s]=(cnt[s]||0)+1}
+    }
+  }
+  for(let i=out.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}
+  grid.innerHTML=out.map(s=>'<div class="lot-cell">'+s+'</div>').join("");
+}
+
+function getHBetLocal(){
+  if(!ME)return 0;
+  const u=ME.data,b=Math.floor(+_$("bet2").value||0);
+  if(u.banned){g2msg("Тебе вигнано з імперії.","lose");return 0}
+  if(b<10){g2msg("Мінімальна ставка — 10 веріті.","lose");return 0}
+  if(b>u.balance){g2msg("Недостатньо веріті.","lose");return 0}
+  return b;
+}
+
+async function finishTicket(){
+  if(!active)return;
+  active=false;btnBuy.disabled=false;btnAll.disabled=true;
+  cv.classList.add("done");
+  if(winMult>0){
+    const payout=Math.round(bet*winMult);
+    const nu=await store.update(c=>{c.balance=(c.balance||0)+payout;c.spins=(c.spins||0)+1;return c});
+    if(nu){ME.data=nu;render();loadLB();if(typeof rollDrop==="function")rollDrop()}
+    g2msg("🎟 Лотерея: три "+winSym+"! +"+payout+" веріті (×"+winMult+")","win");
+    fx("👑",14);if(winMult>=10)bigWin("+"+payout+" веріті");
+  }else{
+    g2msg("🎟 Лотерея: не пощастило. −"+bet+" веріті","lose");
+  }
+}
+
+btnBuy.onclick=async()=>{
+  if(active)return;
+  const b=getHBetLocal();if(!b)return;
+  const nu=await store.update(c=>{if(c.balance<b)return;c.balance-=b;return c});
+  if(!nu)return;
+  ME.data=nu;render();loadLB();
+  bet=b;active=true;scratched=0;
+  btnBuy.disabled=true;btnAll.disabled=false;
+  const bs=typeof boost==="function"?boost()/100:0;
+  makeTicket(Math.random()<Math.min(0.45,0.32+bs*0.4));
+  paintFoil();
+  g2msg("Зітри золотий шар на білеті!","");
+};
+btnAll.onclick=()=>finishTicket();
+
+function scratchAt(clientX,clientY){
+  if(!active)return;
+  const r=cv.getBoundingClientRect();
+  const x=(clientX-r.left)*(cv.width/r.width),y=(clientY-r.top)*(cv.height/r.height);
+  ctx.globalCompositeOperation="destination-out";
+  ctx.beginPath();ctx.arc(x,y,24,0,Math.PI*2);ctx.fill();
+  scratched++;
+  if(scratched%10===0){
+    const d=ctx.getImageData(0,0,cv.width,cv.height).data;
+    let empty=0,tot=0;
+    for(let i=3;i<d.length;i+=32){tot++;if(d[i]<40)empty++}
+    if(empty/tot>0.58)finishTicket();
+  }
+}
+cv.addEventListener("pointerdown",e=>{if(!active)return;drawing=true;scratchAt(e.clientX,e.clientY)});
+cv.addEventListener("pointermove",e=>{if(drawing)scratchAt(e.clientX,e.clientY)});
+["pointerup","pointercancel","pointerleave"].forEach(ev=>cv.addEventListener(ev,()=>{drawing=false}));
+})();
+</script>
+
+
+<script>
+(()=>{
+window.playSeAnim=function(){
+  if(document.getElementById("seAnim"))return;
+  const ov=document.createElement("div");
+  ov.id="seAnim";
+  ov.innerHTML='<canvas id="seCv"></canvas><button type="button" id="seClose" aria-label="Закрити">✕</button>';
+  document.body.appendChild(ov);
+  requestAnimationFrame(()=>ov.classList.add("on"));
+
+  const cv=document.getElementById("seCv"),ctx=cv.getContext("2d");
+  let W=cv.width=innerWidth,H=cv.height=innerHeight,raf=0,alive=true;
+  const rs=()=>{W=cv.width=innerWidth;H=cv.height=innerHeight};
+  addEventListener("resize",rs);
+
+  function close(){
+    if(!alive)return;alive=false;cancelAnimationFrame(raf);removeEventListener("resize",rs);
+    ov.classList.remove("on");setTimeout(()=>ov.remove(),700);
+  }
+  document.getElementById("seClose").onclick=e=>{e.stopPropagation();close()};
+  ov.onclick=close;
+
+  function drawOrganic(cx,cy,baseR,phase,stretch,angle,gradStops,alpha){
+    ctx.save();
+    ctx.translate(cx,cy);
+    ctx.rotate(angle);
+    ctx.scale(1+stretch*0.18,1-stretch*0.12);
+    ctx.beginPath();
+    const pts=48;
+    for(let i=0;i<=pts;i++){
+      const a=(i/pts)*Math.PI*2;
+      const deform=
+        Math.sin(a*2+phase)*0.16+
+        Math.cos(a*3-phase*0.8)*0.11+
+        Math.sin(a*4+phase*1.3)*0.06;
+      const r=baseR*(1+deform);
+      const x=Math.cos(a)*r,y=Math.sin(a)*r;
+      if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+    }
+    ctx.closePath();
+    const gr=ctx.createRadialGradient(-baseR*0.25,-baseR*0.25,baseR*0.1,0,0,baseR*1.35);
+    gradStops.forEach(([stop,col])=>gr.addColorStop(stop,col));
+    ctx.globalAlpha=alpha;
+    ctx.fillStyle=gr;
+    ctx.shadowColor=gradStops[1][1];
+    ctx.shadowBlur=48;
+    ctx.fill();
+    ctx.restore();
+  }
+
+  const t0=performance.now();
+  function frame(now){
+    if(!alive)return;
+    const t=(now-t0)/1000;
+    ctx.clearRect(0,0,W,H);
+
+    // М'яке тепле фонове сяйво
+    const minDim=Math.min(W,H);
+    const pulse=Math.sin(t*1.15)*0.5+0.5;
+    const bg=ctx.createRadialGradient(W/2,H/2,minDim*0.05,W/2,H/2,minDim*0.75);
+    bg.addColorStop(0,"rgba(255,176,120,"+(0.16+pulse*0.09)+")");
+    bg.addColorStop(0.5,"rgba(210,105,120,"+(0.10+pulse*0.05)+")");
+    bg.addColorStop(1,"rgba(0,0,0,0)");
+    ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+
+    // Цикл зближення, переплетення та контакту
+    const orbit=Math.sin(t*0.52);
+    const dist=minDim*(0.135*(1-0.62*Math.abs(Math.sin(t*0.42))))*(0.88+pulse*0.12);
+    const ang=t*0.36;
+    const baseR=minDim*(0.19+pulse*0.028);
+
+    const x1=W/2+Math.cos(ang)*dist;
+    const y1=H/2+Math.sin(ang*1.15)*dist*0.55;
+    const x2=W/2-Math.cos(ang)*dist;
+    const y2=H/2-Math.sin(ang*1.15)*dist*0.55;
+
+    ctx.globalCompositeOperation="screen";
+
+    // Фігура 1: тепле золото / бурштин
+    drawOrganic(
+      x1,y1,baseR,t*0.95,Math.sin(t*0.85),ang*0.5,
+      [[0,"#fff4d8"],[0.45,"#ffb56b"],[0.82,"#e06d53"],[1,"rgba(160,55,70,0)"]],
+      0.86
+    );
+
+    // Фігура 2: м'який корал / рожеве тепло
+    drawOrganic(
+      x2,y2,baseR*0.96,-t*0.88+1.6,Math.cos(t*0.78),-ang*0.45,
+      [[0,"#ffe6f0"],[0.45,"#ff8a9e"],[0.82,"#c94d7a"],[1,"rgba(90,25,65,0)"]],
+      0.84
+    );
+
+    // Спільне світле ядро в точці контакту
+    const contact=(1-dist/(minDim*0.18));
+    if(contact>0){
+      const cr=minDim*(0.09+contact*0.07)*(0.9+pulse*0.15);
+      const cg=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,cr);
+      cg.addColorStop(0,"rgba(255,246,220,"+(0.42*contact)+")");
+      cg.addColorStop(0.5,"rgba(255,175,130,"+(0.22*contact)+")");
+      cg.addColorStop(1,"rgba(255,120,100,0)");
+      ctx.fillStyle=cg;ctx.beginPath();ctx.arc(W/2,H/2,cr,0,Math.PI*2);ctx.fill();
+    }
+
+    // Дрібні теплі іскри, що плавно кружляють
+    ctx.globalCompositeOperation="lighter";
+    for(let i=0;i<16;i++){
+      const pa=t*0.25+i*0.4;
+      const pr=minDim*(0.16+0.14*Math.sin(t*0.3+i*1.7));
+      const px=W/2+Math.cos(pa+orbit*0.4)*pr;
+      const py=H/2+Math.sin(pa*1.2)*pr*0.65;
+      ctx.globalAlpha=0.22+0.25*Math.sin(t*1.6+i*2.1)**2;
+      ctx.fillStyle=i%2?"#ffdcb0":"#ffb2b8";
+      ctx.beginPath();ctx.arc(px,py,1.8+pulse*1.2,0,Math.PI*2);ctx.fill();
+    }
+
+    ctx.globalCompositeOperation="source-over";
+    ctx.globalAlpha=1;
+    raf=requestAnimationFrame(frame);
+  }
+  raf=requestAnimationFrame(frame);
+};
+})();
+</script>
+
+
+<script>
+(()=>{
+const _$=id=>document.getElementById(id);
+const rndDig=n=>Array.from({length:n},()=>Math.floor(Math.random()*10)).join("");
+const rndLet=()=>"ABCDEFGHIJKLMNOPQRSTUVWXYZ"[Math.floor(Math.random()*26)];
+const genSyncCode=()=>"VERC-"+rndDig(3)+"-"+rndDig(1)+"-"+rndDig(2)+"-"+rndDig(3)+"-"+rndLet();
+const SYNC_RE=/^VERC-\d{3}-\d-\d{2}-\d{3}-[A-Z]$/;
+
+async function ensureSyncCode(){
+  if(!ME)return "";
+  const u=ME.data;
+  const devId=window.DEV_ID||ME.id;
+  const devIp=window.DEV_IP||u.ip||"unknown";
+  const devInfo={ua:(navigator.userAgent||"").slice(0,80),screen:screen.width+"x"+screen.height,ip:devIp,ts:Date.now()};
+  let code=u.syncCode;
+  if(!code||!SYNC_RE.test(code)){
+    code=genSyncCode();
+    const nu=await store.update(c=>{
+      c.syncCode=c.syncCode&&SYNC_RE.test(c.syncCode)?c.syncCode:code;
+      c.linkedDevices={...(c.linkedDevices||{}),[devId]:devInfo};
+      c.ips={...(c.ips||{}),[devIp.replace(/\./g,"_").replace(/:/g,"-")]:Date.now()};
+      return c;
+    });
+    if(nu){ME.data=nu;code=nu.syncCode}
+  }else if(!(u.linkedDevices&&u.linkedDevices[devId])){
+    const nu=await store.update(c=>{
+      c.linkedDevices={...(c.linkedDevices||{}),[devId]:devInfo};
+      c.ips={...(c.ips||{}),[devIp.replace(/\./g,"_").replace(/:/g,"-")]:Date.now()};
+      return c;
+    });
+    if(nu)ME.data=nu;
+  }
+  if(online&&fdb&&code){
+    try{await fdb.ref("syncCodes/"+code).set(ME.id)}catch(e){}
+  }
+  return code;
+}
+
+function renderSyncModal(){
+  if(!ME)return;
+  const u=ME.data,en=window.LANG==="en";
+  const code=u.syncCode||"—";
+  _$("syncMyCode").textContent=code;
+  const devs=u.linkedDevices||{};
+  const keys=Object.keys(devs);
+  const count=Math.max(1,keys.length);
+  _$("syncCount").textContent=(en?"Linked devices: ":"Синхронізованих пристроїв: ")+count+" / 4";
+  const devEl=_$("syncDevs");
+  if(keys.length){
+    devEl.innerHTML=keys.map((k,i)=>{
+      const d=devs[k]||{};
+      const isMe=k===(window.DEV_ID||ME.id);
+      const isMob=/Mobile|Android|iPhone|iPad/i.test(d.ua||"");
+      return '<div class="sync-dev"><span>'+(isMob?"📱":"💻")+' '+(en?"Device ":"Пристрій ")+(i+1)+(isMe?(en?" (this)":" (цей)"):"")+'</span><span style="opacity:.75">'+(d.screen||"")+' · '+(d.ip||"?")+'</span></div>';
+    }).join("");
+  }else{
+    devEl.innerHTML='<div class="sync-dev"><span>'+(en?"This device":"Цей пристрій")+'</span><span style="opacity:.75">'+(u.ip||"?")+'</span></div>';
+  }
+}
+
+const sBtn=_$("syncBtn"),sModal=_$("syncModal");
+if(sBtn&&sModal){
+  sBtn.onclick=async()=>{
+    _$("syncMsg").textContent="";
+    _$("syncIn").value="";
+    sModal.hidden=false;
+    await ensureSyncCode();
+    renderSyncModal();
+  };
+  document.querySelectorAll(".sx").forEach(b=>b.onclick=()=>{sModal.hidden=true});
+}
+
+const sCopy=_$("syncCopy");
+if(sCopy)sCopy.onclick=async()=>{
+  const code=_$("syncMyCode").textContent.trim();
+  if(!code||code==="—")return;
+  try{await navigator.clipboard.writeText(code);toast("📋 Код скопійовано: "+code)}
+  catch(e){toast("Код: "+code)}
+};
+
+const sLink=_$("syncLink");
+if(sLink)sLink.onclick=async()=>{
+  const msg=_$("syncMsg"),en=window.LANG==="en";
+  msg.className="info";
+  const raw=_$("syncIn").value.trim().toUpperCase().replace(/\s+/g,"");
+  if(!SYNC_RE.test(raw)){
+    msg.className="lose";
+    msg.textContent=en?"Invalid format. Use VERC-000-0-00-000-A":"Невірний формат. Потрібно VERC-000-0-00-000-A";
+    return;
+  }
+  if(ME&&ME.data.syncCode===raw){
+    msg.textContent=en?"You are already using this code!":"Цей код уже активний на цьому пристрої!";
+    return;
+  }
+  if(!online||!fdb){
+    msg.className="lose";
+    msg.textContent=en?"Sync requires Firebase online connection":"Синхронізація потребує підключення онлайн (Firebase)";
+    return;
+  }
+  sLink.disabled=true;
+  try{
+    const mapSnap=await withTimeout(fdb.ref("syncCodes/"+raw).once("value"),4000);
+    const targetUid=mapSnap&&mapSnap.val();
+    if(!targetUid){
+      msg.className="lose";
+      msg.textContent=en?"Code not found!":"Такий код не знайдено!";
+      sLink.disabled=false;return;
+    }
+    const devId=window.DEV_ID||ME.id;
+    const devIp=window.DEV_IP||"unknown";
+    const devInfo={ua:(navigator.userAgent||"").slice(0,80),screen:screen.width+"x"+screen.height,ip:devIp,ts:Date.now()};
+    const tRef=fdb.ref("users/"+targetUid);
+    let tooMany=false,updated=null;
+    await withTimeout(new Promise((res,rej)=>{
+      tRef.transaction(cur=>{
+        if(!cur)return cur;
+        const devs={...(cur.linkedDevices||{})};
+        if(!devs[devId]&&Object.keys(devs).length>=4){tooMany=true;return}
+        devs[devId]=devInfo;
+        cur.linkedDevices=devs;
+        const ipKey=devIp.replace(/\./g,"_").replace(/:/g,"-");
+        cur.ips={...(cur.ips||{}),[ipKey]:Date.now()};
+        cur.syncCode=raw;
+        return cur;
+      },(e,c,snap)=>{
+        if(e)return rej(e);
+        if(c)updated=snap&&snap.val();
+        res();
+      });
+    }),4000);
+    if(tooMany){
+      msg.className="lose";
+      msg.textContent=en?"Limit reached: max 4 synced devices!":"Ліміт вичерпано: максимум 4 синхронізовані пристрої!";
+      sLink.disabled=false;return;
+    }
+    if(!updated){
+      msg.className="lose";
+      msg.textContent=en?"Could not link account":"Не вдалося прив'язати акаунт";
+      sLink.disabled=false;return;
+    }
+    // Перемикаємо цей пристрій на спільний акаунт назавжди
+    try{localStorage.setItem("veriti_sync_uid",targetUid)}catch(e){}
+    if(uref)try{uref.off()}catch(e){}
+    uref=tRef;
+    ME={id:targetUid,data:updated};
+    lsSet(targetUid,updated);
+    if(typeof startSync==="function")startSync();
+    $("nick").value=updated.name;
+    render();loadLB();renderSyncModal();
+    msg.className="win";
+    msg.textContent=en?"Synced! Both devices now share this account.":"✔ Синхронізовано! Спільний акаунт активовано.";
+    toast("🔗 Акаунт синхронізовано! Код: "+raw);
+    _$("syncIn").value="";
+  }catch(e){
+    msg.className="lose";
+    msg.textContent=en?"Sync error — try again":"Помилка синхронізації — спробуй ще раз";
+  }
+  sLink.disabled=false;
 };
 })();
 </script>
