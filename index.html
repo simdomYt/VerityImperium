@@ -1013,8 +1013,19 @@ async function init(){
   try{
     firebase.initializeApp(CFG);fdb=firebase.database();
     uref=fdb.ref("users/"+id);
-    const snap=await withTimeout(fdb.ref(".info/connected").once("value"),3000);
-    online=!!(snap&&snap.val()===true);
+    const connRef=fdb.ref(".info/connected");
+    online=await new Promise(res=>{
+      let done=false;
+      const tm=setTimeout(()=>{if(!done){done=true;res(false)}},4500);
+      connRef.on("value",s=>{
+        const ok=!!(s&&s.val()===true);
+        if(ok){
+          online=true;
+          if(!done){done=true;clearTimeout(tm);res(true)}
+          const di=$("devinfo");if(di&&ME)di.textContent=di.textContent.replace(/🟡 Офлайн-режим[^·]*/,"🟢 Підключено до Firebase ");
+        }
+      });
+    });
   }catch(e){online=false}
   const fresh={name:"Підданий "+id.slice(0,4),balance:START,bonusClaimed:true,createdAt:Date.now(),ip,device:{ua:navigator.userAgent,screen:screen.width+"x"+screen.height,tz:Intl.DateTimeFormat().resolvedOptions().timeZone,lang:navigator.language},spins:0};
   const data=await store.load(id,fresh);
@@ -3292,6 +3303,43 @@ if(sCopy)sCopy.onclick=async()=>{
   catch(e){toast("Код: "+code)}
 };
 
+
+async function finishMutualLink(targetUid,sharedCode){
+  const msg=_$("syncMsg"),en=window.LANG==="en";
+  const devId=window.DEV_ID||ME.id;
+  const devIp=window.DEV_IP||"unknown";
+  const devInfo={ua:(navigator.userAgent||"").slice(0,80),screen:screen.width+"x"+screen.height,ip:devIp,ts:Date.now()};
+  const tRef=fdb.ref("users/"+targetUid);
+  let tooMany=false,updated=null;
+  await withTimeout(new Promise((res,rej)=>{
+    tRef.transaction(cur=>{
+      if(!cur)return cur;
+      const devs={...(cur.linkedDevices||{})};
+      if(!devs[devId]&&Object.keys(devs).length>=4){tooMany=true;return}
+      devs[devId]=devInfo;
+      cur.linkedDevices=devs;
+      const ipKey=devIp.replace(/\./g,"_").replace(/:/g,"-");
+      cur.ips={...(cur.ips||{}),[ipKey]:Date.now()};
+      cur.syncCode=sharedCode;
+      return cur;
+    },(e,c,snap)=>{if(e)return rej(e);if(c)updated=snap&&snap.val();res()});
+  }),5000);
+  if(tooMany){msg.className="lose";msg.textContent=en?"Limit reached: max 4 synced devices!":"Ліміт вичерпано: максимум 4 синхронізовані пристрої!";return}
+  if(!updated){msg.className="lose";msg.textContent=en?"Could not link account":"Не вдалося прив'язати акаунт";return}
+  try{localStorage.setItem("veriti_sync_uid",targetUid)}catch(e){}
+  if(uref)try{uref.off()}catch(e){}
+  uref=tRef;online=true;
+  ME={id:targetUid,data:updated};
+  lsSet(targetUid,updated);
+  if(typeof startSync==="function")startSync();
+  $("nick").value=updated.name;
+  render();loadLB();renderSyncModal();
+  msg.className="win";
+  msg.textContent=en?"Synced! Both devices now share this account.":"✔ Взаємно синхронізовано! Спільний акаунт активовано.";
+  toast("🔗 Акаунт синхронізовано! Код: "+sharedCode);
+  _$("syncIn").value="";
+}
+
 const sLink=_$("syncLink");
 if(sLink)sLink.onclick=async()=>{
   const msg=_$("syncMsg"),en=window.LANG==="en";
@@ -3306,65 +3354,48 @@ if(sLink)sLink.onclick=async()=>{
     msg.textContent=en?"You are already using this code!":"Цей код уже активний на цьому пристрої!";
     return;
   }
-  if(!online||!fdb){
+  if(!fdb){
     msg.className="lose";
     msg.textContent=en?"Sync requires Firebase online connection":"Синхронізація потребує підключення онлайн (Firebase)";
     return;
   }
   sLink.disabled=true;
   try{
-    const mapSnap=await withTimeout(fdb.ref("syncCodes/"+raw).once("value"),4000);
+    const myCode=await ensureSyncCode();
+    const mapSnap=await withTimeout(fdb.ref("syncCodes/"+raw).once("value"),5000);
     const targetUid=mapSnap&&mapSnap.val();
     if(!targetUid){
       msg.className="lose";
-      msg.textContent=en?"Code not found!":"Такий код не знайдено!";
+      msg.textContent=en?"Code not found! Make sure the other device opened Sync.":"Код не знайдено! Відкрий вікно «Синхронізація» на іншому пристрої.";
       sLink.disabled=false;return;
     }
-    const devId=window.DEV_ID||ME.id;
-    const devIp=window.DEV_IP||"unknown";
-    const devInfo={ua:(navigator.userAgent||"").slice(0,80),screen:screen.width+"x"+screen.height,ip:devIp,ts:Date.now()};
-    const tRef=fdb.ref("users/"+targetUid);
-    let tooMany=false,updated=null;
-    await withTimeout(new Promise((res,rej)=>{
-      tRef.transaction(cur=>{
-        if(!cur)return cur;
-        const devs={...(cur.linkedDevices||{})};
-        if(!devs[devId]&&Object.keys(devs).length>=4){tooMany=true;return}
-        devs[devId]=devInfo;
-        cur.linkedDevices=devs;
-        const ipKey=devIp.replace(/\./g,"_").replace(/:/g,"-");
-        cur.ips={...(cur.ips||{}),[ipKey]:Date.now()};
-        cur.syncCode=raw;
-        return cur;
-      },(e,c,snap)=>{
-        if(e)return rej(e);
-        if(c)updated=snap&&snap.val();
-        res();
-      });
-    }),4000);
-    if(tooMany){
-      msg.className="lose";
-      msg.textContent=en?"Limit reached: max 4 synced devices!":"Ліміт вичерпано: максимум 4 синхронізовані пристрої!";
+    // Взаємна перевірка: обидва пристрої мають ввести коди один одного!
+    const myKey=myCode+"__"+raw;
+    const revKey=raw+"__"+myCode;
+    await withTimeout(fdb.ref("syncHandshakes/"+myKey).set({fromUid:ME.id,toUid:targetUid,fromCode:myCode,toCode:raw,ts:Date.now()}),4000);
+    const revSnap=await withTimeout(fdb.ref("syncHandshakes/"+revKey).once("value"),4000);
+    const rev=revSnap&&revSnap.val();
+    if(!rev){
+      msg.className="info";
+      msg.textContent=en
+        ?("Waiting for the other device to enter your code: "+myCode)
+        :("Запит відправлено! Тепер на іншому пристрої введи твій код: "+myCode);
+      // Чекаємо підтвердження від іншого пристрою у реальному часі
+      const wRef=fdb.ref("syncHandshakes/"+revKey);
+      const onMatch=async s=>{
+        if(!s.val())return;
+        wRef.off("value",onMatch);
+        // Обидва підтвердили — визначаємо єдиний спільний UID (менший лексикографічно або існуючий target)
+        const sharedUid=targetUid<ME.id?targetUid:ME.id;
+        await finishMutualLink(sharedUid,sharedUid===targetUid?raw:myCode);
+      };
+      wRef.on("value",onMatch);
       sLink.disabled=false;return;
     }
-    if(!updated){
-      msg.className="lose";
-      msg.textContent=en?"Could not link account":"Не вдалося прив'язати акаунт";
-      sLink.disabled=false;return;
-    }
-    // Перемикаємо цей пристрій на спільний акаунт назавжди
-    try{localStorage.setItem("veriti_sync_uid",targetUid)}catch(e){}
-    if(uref)try{uref.off()}catch(e){}
-    uref=tRef;
-    ME={id:targetUid,data:updated};
-    lsSet(targetUid,updated);
-    if(typeof startSync==="function")startSync();
-    $("nick").value=updated.name;
-    render();loadLB();renderSyncModal();
-    msg.className="win";
-    msg.textContent=en?"Synced! Both devices now share this account.":"✔ Синхронізовано! Спільний акаунт активовано.";
-    toast("🔗 Акаунт синхронізовано! Код: "+raw);
-    _$("syncIn").value="";
+    // Обидва коди вже введено взаємно — синхронізуємо обидва пристрої на єдиний акаунт!
+    const sharedUid=targetUid<ME.id?targetUid:ME.id;
+    const sharedCode=sharedUid===targetUid?raw:myCode;
+    await finishMutualLink(sharedUid,sharedCode);
   }catch(e){
     msg.className="lose";
     msg.textContent=en?"Sync error — try again":"Помилка синхронізації — спробуй ще раз";
